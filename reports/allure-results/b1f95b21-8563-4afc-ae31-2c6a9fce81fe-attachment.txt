@@ -1,0 +1,6 @@
+11:10:32 | INFO  | 点击 tab: 首页
+11:10:34 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:43 | INFO  | 点击 tab: 首页
+11:10:45 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:45 | INFO  | 
+11:10:45 | INFO  | ===== 首页 DOM 体积 =====

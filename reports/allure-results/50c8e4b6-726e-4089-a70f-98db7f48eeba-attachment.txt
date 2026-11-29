@@ -1,0 +1,8 @@
+12:58:04 | INFO  | Appium 会话已创建: 37e21d90-b841-455d-8dc5-b7804ee21cf0
+12:58:04 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+12:58:25 | INFO  | 点击 tab: 首页
+12:58:41 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+12:58:41 | INFO  | 
+12:58:41 | INFO  | ===== 我的页登录态结构 =====
+12:58:52 | INFO  | 点击 tab: 我的
+12:58:54 | INFO  | 切到 WebView: pages/tabbar/user/my[4]

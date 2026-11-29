@@ -1,0 +1,1 @@
+INFO     lilishop:conftest.py:65 Appium 会话已关闭

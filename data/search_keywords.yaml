@@ -1,0 +1,28 @@
+# =============================================================================
+# UI 搜索用例的关键词矩阵（pytest.mark.parametrize 的参数源）
+#
+# 字段：
+#   id      : 用例 id，出现在报告与 -k 过滤里，必须唯一
+#   keyword : 搜索词
+#   smoke   : true = 打进 smoke 冒烟集；false = 只进 regression
+#   note    : 给人看的备注，失败提示里也会带上
+#
+# 断言口径刻意写得宽松：只校验「进入结果态（排序栏出现）」，
+# 商品列表是否渲染交给 test_search_result_has_goods（已知缺陷 BUG-006 用 xfail 固化）。
+# 商品数、排序结果每天都在变，把具体数字写进参数表，第二天环境一变整套矩阵就全红。
+# =============================================================================
+
+- id: ui-kw-phone
+  keyword: 手机
+  smoke: true
+  note: 高热度词，结果页排序栏必现
+
+- id: ui-kw-tablet
+  keyword: 平板电脑
+  smoke: false
+  note: 分词场景，验证输入法/回车链路
+
+- id: ui-kw-luohanguo
+  keyword: 罗汉果
+  smoke: false
+  note: 低热度长尾词，验证空/少结果不会退化

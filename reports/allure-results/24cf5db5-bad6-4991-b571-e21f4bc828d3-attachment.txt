@@ -1,0 +1,6 @@
+13:21:06 | INFO  | 点击 tab: 首页
+13:21:08 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:21:08 | INFO  | 
+13:21:08 | INFO  | ===== 切到购物车 =====
+13:21:18 | INFO  | 点击 tab: 购物车
+13:21:23 | INFO  | 切到 WebView: pages/tabbar/cart/cartList[3]

@@ -1,0 +1,7 @@
+INFO     lilishop:base_page.py:243 点击 tab: 首页
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 切到分类 =====
+INFO     lilishop:base_page.py:243 点击 tab: 分类
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/category/category[2]
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/category/category[2]

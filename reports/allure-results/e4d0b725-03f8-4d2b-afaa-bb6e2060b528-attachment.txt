@@ -1,0 +1,9 @@
+11:08:52 | INFO  | 点击 tab: 首页
+11:08:54 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:08:54 | INFO  | 
+11:08:54 | INFO  | ===== 冷启动 App =====
+11:08:54 | INFO  | 重启 App（恢复干净的初始状态）
+11:09:13 | INFO  | 点击 tab: 首页
+11:09:23 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:23 | INFO  | 
+11:09:23 | INFO  | ===== 校验首页渲染 =====

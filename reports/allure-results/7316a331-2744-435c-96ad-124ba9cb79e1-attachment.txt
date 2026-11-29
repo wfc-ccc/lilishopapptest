@@ -1,0 +1,20 @@
+INFO     lilishop:base_page.py:243 点击 tab: 首页
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 搜索关键词: 手机 =====
+INFO     lilishop:base_page.py:243 点击 tab: 首页
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+WARNING  lilishop:search_page.py:48 首页搜索入口不可用（Message: 以下文案都点不到: ['搜索']
+），改用分类页入口
+INFO     lilishop:base_page.py:243 点击 tab: 分类
+WARNING  lilishop:tab_pages.py:32 分类: 未等到路由 pages/tabbar/category/category，重启 App 后重试
+INFO     lilishop:base_page.py:273 重启 App（恢复干净的初始状态）
+INFO     lilishop:base_page.py:243 点击 tab: 分类
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/category/category[2]
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/category/category[2]
+INFO     lilishop:base_page.py:163 切到 WebView: pages/navigation/search/searchPage[3]
+INFO     lilishop:base_page.py:163 切到 WebView: pages/navigation/search/searchPage[3]
+INFO     lilishop:base_page.py:482 输入框[0] <- 手机
+INFO     lilishop:base_page.py:503 回车提交
+INFO     lilishop:search_page.py:64 搜索提交: 手机

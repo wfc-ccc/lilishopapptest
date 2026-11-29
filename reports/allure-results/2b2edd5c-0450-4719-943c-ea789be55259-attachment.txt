@@ -1,0 +1,14 @@
+13:01:15 | INFO  | back 退回 tabbar（第 1 次）
+13:01:18 | INFO  | 点击 tab: 首页
+13:01:36 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:01:36 | INFO  | 
+13:01:36 | INFO  | ===== 图形验证码检测 =====
+13:01:46 | INFO  | 点击 tab: 我的
+13:01:50 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:01 | INFO  | 点击 tab: 我的
+13:02:05 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:08 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:13 | INFO  | 切到 WebView: pages/passport/login[13]
+13:02:15 | ERROR | 用例失败，已截图: D:\Program Files\pythen12\tode\lilishopapptest\screenshots\FAIL_testcases_test_login_TestLoginGuard_test_graphic_captcha_is_reported_explicitly.png
+13:02:19 | ERROR | 页面快照: D:\Program Files\pythen12\tode\lilishopapptest\logs\testcases_test_login_TestLoginGuard_test_graphic_captcha_is_reported_explicitly_page.html
+上下文: {"context": "WEBVIEW_cn.lili.lilishop", "contexts": ["NATIVE_APP", "WEBVIEW_cn.lili.lilishop"], "titles": ["pages/tabbar/user/my[4]", "pages/tabbar/home/index[1]", "pages/tabbar/category/category[2]", "pages/tabbar/cart/cartList[3]", "pages/passport/login[13]", "pages/passport/login[5]", "View"]}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "size-0",
+    "page": 1,
+    "size": 0,
+    "expect": "ok",
+    "expect_size": 10,
+    "note": "实测服务端静默回退为 10（BUG-004：下限未校验）"
+  },
+  {
+    "id": "size-1",
+    "page": 1,
+    "size": 1,
+    "expect": "ok",
+    "expect_size": 1,
+    "note": "最小合法分页"
+  },
+  {
+    "id": "size-100",
+    "page": 1,
+    "size": 100,
+    "expect": "ok",
+    "expect_size": 100,
+    "note": "上下限内的最大值"
+  },
+  {
+    "id": "size-101",
+    "page": 1,
+    "size": 101,
+    "expect": "ok",
+    "max_size": 100,
+    "note": "刚越上限，服务端应截断到 100"
+  },
+  {
+    "id": "size-1000",
+    "page": 1,
+    "size": 1000,
+    "expect": "ok",
+    "max_size": 100,
+    "note": "极端越界，验证抓取/拖库保护"
+  },
+  {
+    "id": "page-0",
+    "page": 0,
+    "size": 10,
+    "expect": "ok",
+    "min_current": 1,
+    "note": "页码 0 应归一化为第 1 页"
+  },
+  {
+    "id": "page-negative",
+    "page": -1,
+    "size": 10,
+    "expect": "ok",
+    "min_current": 1,
+    "note": "负页码不得产生负偏移"
+  },
+  {
+    "id": "page-out-of-range",
+    "page": 999999,
+    "size": 10,
+    "expect": "ok",
+    "expect_empty": true,
+    "note": "远超末页，应返回空列表而不是报错或回第一页"
+  },
+  {
+    "id": "size-not-number",
+    "page": 1,
+    "size": "abc",
+    "expect": "biz_error",
+    "note": "类型转换失败应返回业务错误码，不能 5xx"
+  },
+  {
+    "id": "page-not-number",
+    "page": "abc",
+    "size": 10,
+    "expect": "biz_error",
+    "note": "同上，页码非法"
+  }
+]

@@ -1,0 +1,4 @@
+11:09:32 | INFO  | 点击 tab: 首页
+11:09:34 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:34 | INFO  | 
+11:09:34 | INFO  | ===== 校验前台 Activity =====

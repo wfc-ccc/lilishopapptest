@@ -1,0 +1,186 @@
+
+---------------------------- live log sessionstart ----------------------------
+13:14:22 | ================================================================
+13:14:22 | 被测设备: UDID emulator-5554
+13:14:22 | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+13:14:22 | Appium: http://127.0.0.1:4723   no_reset=True
+13:14:22 | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+13:14:22 | 登录态: 未注入（鉴权域接口用例将 skip）
+13:14:22 | ================================================================
+
+testcases/test_api_goods.py::TestGoodsSearch::test_search_default_returns_page 
+------------------------------- live log setup --------------------------------
+13:14:22 | 匿名客户端就绪，uuid=2ebe0e74-4cb7-4021-9799-f27ea2dc98ff
+-------------------------------- live log call --------------------------------
+13:14:22 | 
+13:14:22 | ===== GET /goods/goods/search 默认分页 =====
+PASSED                                                                   [  5%]
+testcases/test_api_goods.py::TestGoodsDetail::test_goods_info_fields 
+-------------------------------- live log call --------------------------------
+13:14:23 | 
+13:14:23 | ===== GET /goods/goods/get/2125864897761988610 =====
+PASSED                                                                   [ 11%]
+testcases/test_api_goods.py::TestGoodsDetail::test_goods_sku_stock 
+-------------------------------- live log call --------------------------------
+13:14:23 | 
+13:14:23 | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+PASSED                                                                   [ 16%]
+testcases/test_login.py::TestLogin::test_sms_login 
+------------------------------- live log setup --------------------------------
+13:14:30 | Appium 会话已创建: 589f4c1a-f817-4c37-a4fb-1e2cc961ddac
+13:14:30 | 设备模式: UDID 直连 (Lilishop_API30)
+13:15:22 | back 退回 tabbar（第 1 次）
+13:15:28 | back 退回 tabbar（第 2 次）
+13:15:32 | 点击 tab: 我的
+13:15:48 | 切到 WebView: pages/tabbar/user/my[4]
+13:15:58 | 点击 tab: 我的
+13:16:01 | 切到 WebView: pages/tabbar/user/my[4]
+13:16:03 | 切到 WebView: pages/tabbar/user/my[4]
+13:16:07 | 切到 WebView: pages/passport/login[16]
+13:16:22 | back 退回 tabbar（第 1 次）
+13:16:28 | back 退回 tabbar（第 2 次）
+13:16:29 | 点击 tab: 我的
+13:16:47 | 切到 WebView: pages/tabbar/user/my[4]
+13:16:49 | 切到 WebView: pages/passport/login[5]
+SKIPPED ([环境阻断] App 登录无法自动化：登录页要求图形验证码，自动化...) [ 22%]
+testcases/test_login.py::TestLogin::test_login_is_idempotent SKIPPED     [ 27%]
+testcases/test_search.py::TestSearch::test_search_by_keyword_reaches_result[ui-kw-phone] 
+------------------------------- live log setup --------------------------------
+13:16:59 | 点击 tab: 首页
+13:17:01 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:17:01 | 
+13:17:01 | ===== 搜索关键词: 手机 =====
+13:17:11 | 点击 tab: 首页
+13:17:13 | 切到 WebView: pages/tabbar/home/index[1]
+13:17:15 | 切到 WebView: pages/tabbar/home/index[1]
+13:17:30 | 首页搜索入口不可用（Message: 以下文案都点不到: ['搜索']
+），改用分类页入口
+13:17:40 | 点击 tab: 分类
+13:17:45 | 切到 WebView: pages/tabbar/category/category[2]
+13:17:46 | 切到 WebView: pages/tabbar/category/category[2]
+13:17:50 | 切到 WebView: pages/navigation/search/searchPage[17]
+13:17:51 | 切到 WebView: pages/navigation/search/searchPage[17]
+13:17:52 | 输入框[0] <- 手机
+13:17:52 | 回车提交
+13:17:52 | 搜索提交: 手机
+PASSED                                                                   [ 33%]
+testcases/test_smoke.py::TestLaunch::test_cold_start_returns_home 
+------------------------------- live log setup --------------------------------
+13:18:07 | back 退回 tabbar（第 1 次）
+13:18:13 | back 退回 tabbar（第 2 次）
+13:18:19 | back 退回 tabbar（第 3 次）
+13:18:22 | 点击 tab: 首页
+13:18:40 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:18:40 | 
+13:18:40 | ===== 冷启动 App =====
+13:18:40 | 重启 App（恢复干净的初始状态）
+13:19:00 | 点击 tab: 首页
+13:19:09 | 切到 WebView: pages/tabbar/home/index[1]
+13:19:09 | 
+13:19:09 | ===== 校验首页渲染 =====
+PASSED                                                                   [ 38%]
+testcases/test_smoke.py::TestAppShell::test_foreground_is_app 
+------------------------------- live log setup --------------------------------
+13:19:18 | 点击 tab: 首页
+13:19:20 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:19:20 | 
+13:19:20 | ===== 校验前台 Activity =====
+PASSED                                                                   [ 44%]
+testcases/test_smoke.py::TestAppShell::test_tabbar_has_four_tabs 
+------------------------------- live log setup --------------------------------
+13:19:29 | 点击 tab: 首页
+13:19:31 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:19:31 | 
+13:19:31 | ===== 读取原生 tabbar =====
+PASSED                                                                   [ 50%]
+testcases/test_smoke.py::TestAppShell::test_contexts_contain_webview 
+------------------------------- live log setup --------------------------------
+13:19:41 | 点击 tab: 首页
+13:19:43 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:19:43 | 
+13:19:43 | ===== 检查上下文列表 =====
+PASSED                                                                   [ 55%]
+testcases/test_smoke.py::TestHome::test_home_render 
+------------------------------- live log setup --------------------------------
+13:19:52 | 点击 tab: 首页
+13:19:54 | 切到 WebView: pages/tabbar/home/index[1]
+13:20:03 | 点击 tab: 首页
+13:20:05 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:20:05 | 
+13:20:05 | ===== 首页内容断言 =====
+PASSED                                                                   [ 61%]
+testcases/test_smoke.py::TestHome::test_home_dom_is_not_skeleton 
+------------------------------- live log setup --------------------------------
+13:20:13 | 点击 tab: 首页
+13:20:15 | 切到 WebView: pages/tabbar/home/index[1]
+13:20:23 | 点击 tab: 首页
+13:20:25 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:20:25 | 
+13:20:25 | ===== 首页 DOM 体积 =====
+PASSED                                                                   [ 66%]
+testcases/test_smoke.py::TestTabSwitch::test_switch_to_category 
+------------------------------- live log setup --------------------------------
+13:20:35 | 点击 tab: 首页
+13:20:37 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:20:37 | 
+13:20:37 | ===== 切到分类 =====
+13:20:46 | 点击 tab: 分类
+13:20:52 | 切到 WebView: pages/tabbar/category/category[2]
+13:20:53 | 切到 WebView: pages/tabbar/category/category[2]
+PASSED                                                                   [ 72%]
+testcases/test_smoke.py::TestTabSwitch::test_switch_to_cart 
+------------------------------- live log setup --------------------------------
+13:21:06 | 点击 tab: 首页
+13:21:08 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:21:08 | 
+13:21:08 | ===== 切到购物车 =====
+13:21:18 | 点击 tab: 购物车
+13:21:23 | 切到 WebView: pages/tabbar/cart/cartList[3]
+PASSED                                                                   [ 77%]
+testcases/test_smoke.py::TestTabSwitch::test_switch_to_mine 
+------------------------------- live log setup --------------------------------
+13:21:34 | 点击 tab: 首页
+13:21:36 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:21:36 | 
+13:21:36 | ===== 切到我的 =====
+13:21:47 | 点击 tab: 我的
+13:21:52 | 切到 WebView: pages/tabbar/user/my[4]
+PASSED                                                                   [ 83%]
+testcases/test_smoke.py::TestStability::test_round_trip_back_to_home 
+------------------------------- live log setup --------------------------------
+13:22:03 | 点击 tab: 首页
+13:22:05 | 切到 WebView: pages/tabbar/home/index[1]
+-------------------------------- live log call --------------------------------
+13:22:05 | 
+13:22:05 | ===== tab 往返 分类 → 我的 → 首页 =====
+13:22:17 | 点击 tab: 分类
+13:22:19 | 切到 WebView: pages/tabbar/category/category[2]
+13:22:31 | 点击 tab: 我的
+13:22:33 | 切到 WebView: pages/tabbar/user/my[4]
+13:22:43 | 点击 tab: 首页
+13:22:45 | 切到 WebView: pages/tabbar/home/index[1]
+13:22:47 | 切到 WebView: pages/tabbar/home/index[1]
+PASSED                                                                   [ 88%]
+testcases/test_trade_flow.py::TestAddToCart::test_add_to_cart_then_visible_in_cart SKIPPED [ 94%]
+testcases/test_trade_flow.py::TestAddToCart::test_cart_goods_amount_is_visible SKIPPED [100%]
+------------------------------ live log teardown ------------------------------
+13:22:48 | Appium 会话已关闭
+
+
+- Generated html report: file:///D:/Program%20Files/pythen12/tode/lilishopapptest/reports/smoke_report.html -
+=========================== short test summary info ===========================
+SKIPPED [1] testcases\test_login.py:33: [环境阻断] App 登录无法自动化：登录页要求图形验证码，自动化无法通过（需人工过码或接 OCR）
+SKIPPED [1] testcases\test_login.py:47: [环境阻断] App 登录无法自动化：登录页要求图形验证码，自动化无法通过（需人工过码或接 OCR）
+SKIPPED [1] testcases\test_trade_flow.py:41: [环境阻断] App 登录无法自动化：登录页要求图形验证码，自动化无法通过（需人工过码或接 OCR）
+SKIPPED [1] testcases\test_trade_flow.py:51: [环境阻断] App 登录无法自动化：登录页要求图形验证码，自动化无法通过（需人工过码或接 OCR）
+========== 14 passed, 4 skipped, 68 deselected in 506.38s (0:08:26) ===========

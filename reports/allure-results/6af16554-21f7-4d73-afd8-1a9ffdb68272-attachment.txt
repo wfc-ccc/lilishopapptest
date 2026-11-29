@@ -1,0 +1,9 @@
+INFO     lilishop:base_page.py:243 点击 tab: 首页
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 冷启动 App =====
+INFO     lilishop:base_page.py:273 重启 App（恢复干净的初始状态）
+INFO     lilishop:base_page.py:243 点击 tab: 首页
+INFO     lilishop:base_page.py:163 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 校验首页渲染 =====

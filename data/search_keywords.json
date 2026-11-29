@@ -1,0 +1,40 @@
+[
+  {
+    "id": "kw-hit-phone",
+    "keyword": "手机",
+    "expect": "hit",
+    "min_total": 5,
+    "expect_name_match": true,
+    "note": "实测 total=979，样本「老王手机 / 小王手机」，用于代表高热度词"
+  },
+  {
+    "id": "kw-hit-luohanguo",
+    "keyword": "罗汉果",
+    "expect": "hit",
+    "min_total": 1,
+    "expect_name_match": true,
+    "note": "低热度词，实测 total=3，代表长尾词"
+  },
+  {
+    "id": "kw-hit-lipstick",
+    "keyword": "口红",
+    "expect": "hit",
+    "min_total": 1,
+    "expect_name_match": true,
+    "note": "实测 total=25，名称含品牌与规格，代表中文分词场景"
+  },
+  {
+    "id": "kw-hit-tablet",
+    "keyword": "平板电脑",
+    "expect": "hit",
+    "min_total": 1,
+    "expect_name_match": false,
+    "note": "实测 total=3；分词后首条不一定含完整词组，故不强制名称匹配"
+  },
+  {
+    "id": "kw-empty-random",
+    "keyword": "zzzz_no_such_goods_9x7",
+    "expect": "empty",
+    "note": "必空关键词：用于验证空结果不会回退成全量数据"
+  }
+]

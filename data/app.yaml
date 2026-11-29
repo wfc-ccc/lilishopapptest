@@ -1,0 +1,63 @@
+# =============================================================================
+# App 端配置总表（唯一来源，代码里的默认值只是兜底）
+#
+# 生效优先级：环境变量 > 本文件 > settings.py 里的默认值
+# 换机器/换环境时只改这里，不要改代码。
+# =============================================================================
+
+device:
+  # Android Studio Device Manager 里创建的 AVD 名称（-avd 后面跟的就是它，不是 emulator-5554）
+  # 注意：APK 的 ABI 必须与 AVD 镜像架构一致，本 APK 含 x86，对应 API30 x86 镜像
+  avd_name: Lilishop_API30
+
+  # 已启动模拟器的序列号。只有设置环境变量 LILISHOP_UDID 时才走「直连」模式；
+  # 本文件的 udid 仅用于 adb install / 日志展示
+  udid: emulator-5554
+
+  appium_url: "http://127.0.0.1:4723"
+
+  apk_path: "D:\\Android\\apk\\lilishop\\lilishop.apk"
+
+  # 以下包名/Activity 由 aapt2 dump badging 实测得出（v4.5.4）
+  app_package: "cn.lili.lilishop"
+  app_activity: "io.dcloud.PandoraEntry"
+
+  adb_path: "D:\\Android\\Sdk\\platform-tools\\adb.exe"
+  emulator_path: "D:\\Android\\Sdk\\emulator\\emulator.exe"
+
+  # True：保留登录态与已同意的隐私协议，整个测试周期只登录一次
+  no_reset: true
+
+  # Appium 通过 appium:avd 启动模拟器时等待的上限（模拟器冷启动在机械盘上可能 60~90s）
+  avd_launch_timeout_ms: 120000
+  avd_ready_timeout_ms: 120000
+
+# --------------------------------------------------------------------------- 账号
+account:
+  mobile: "13011111111"
+  # 测试环境短信验证码固定为 111111（生产不可用，故本工程只对测试环境负责）
+  sms_code: "111111"
+  password: "123456"
+
+# --------------------------------------------------------------------------- 交易链路
+trade:
+  # 商品入口：category（分类页逐级进商品）/ search（搜索词进商品）
+  # 默认 category 的原因：App 搜索结果页列表空白（BUG-006），搜索入口暂时走不通
+  entry: category
+  keyword: "手机"
+  # 指定 goodsId 时优先直连商品详情（留空则走列表点第一个商品）
+  goods_id: ""
+  # SKU 面板里选第几个规格选项（0 表示第一个）
+  sku_index: 0
+  # 是否真的点「提交订单」：会在演示环境生成一条订单
+  allow_submit: true
+  receiver:
+    name: "自动化测试"
+    mobile: "13011111111"
+    region: "北京市 北京市 朝阳区"
+    detail: "自动化测试地址 1 号"
+
+# --------------------------------------------------------------------------- 超时（秒）
+timeout:
+  page: 25     # 页面级等待（WebView 渲染、路由切换）
+  element: 15  # 元素级等待（按钮/输入框可点击）

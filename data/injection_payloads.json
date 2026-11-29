@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sql-quote",
+    "value": "1' OR 1=1",
+    "risk": "SQL 注入（引号闭合）"
+  },
+  {
+    "id": "sql-union",
+    "value": "1 UNION SELECT 1,2,3",
+    "risk": "SQL 注入（联合查询）"
+  },
+  {
+    "id": "path-traversal",
+    "value": "../../etc/passwd",
+    "risk": "路径穿越"
+  },
+  {
+    "id": "xss-script",
+    "value": "<script>alert(1)</script>",
+    "risk": "反射型 XSS"
+  },
+  {
+    "id": "null-byte",
+    "value": "%00",
+    "risk": "空字节截断"
+  },
+  {
+    "id": "huge-number",
+    "value": "9999999999999999999999",
+    "risk": "长整型溢出 / 越界查询"
+  },
+  {
+    "id": "emoji",
+    "value": "😀😀😀",
+    "risk": "多字节字符编码异常"
+  },
+  {
+    "id": "uuid-zero",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "risk": "合法格式但无对应数据"
+  }
+]

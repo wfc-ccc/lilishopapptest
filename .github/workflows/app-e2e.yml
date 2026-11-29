@@ -1,0 +1,135 @@
+# =============================================================================
+# App 端 E2E（self-hosted Windows runner，机器上预装 Android SDK / Appium / Python）
+#
+# 为什么必须 self-hosted：
+#   模拟器需要 KVM/HAXM 硬件加速与本地 Android SDK，GitHub 托管 runner 上没有
+#   可持续运行的 AVD，跑一次要几分钟且极不稳定。
+#
+# 流水线顺序（与验收标准 10 一致）：
+#   启动 AVD → adb 安装 APK → 启动 Appium → pytest -m smoke → 上传报告与失败截图
+# =============================================================================
+name: app-e2e
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      marker:
+        description: "pytest marker（smoke / regression / ui）"
+        required: false
+        default: smoke
+
+concurrency:
+  group: app-e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-e2e:
+    # 标签按 runner 实际配置改：[self-hosted, windows, android]
+    runs-on: [self-hosted, windows, android]
+    timeout-minutes: 45
+
+    env:
+      # 设备与应用配置：覆盖 data/app.yaml，仓库里不落本机绝对路径
+      LILISHOP_AVD: Lilishop_API30
+      LILISHOP_UDID: emulator-5554
+      LILISHOP_APPIUM_URL: http://127.0.0.1:4723
+      LILISHOP_APK: D:\Android\apk\lilishop\lilishop.apk
+      LILISHOP_ADB: D:\Android\Sdk\platform-tools\adb.exe
+      LILISHOP_EMULATOR: D:\Android\Sdk\emulator\emulator.exe
+      APPIUM_BIN: D:\Android\npm\appium.cmd
+      PYTHONUTF8: "1"
+
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+
+      - name: 环境自检（Python / adb / emulator / appium）
+        shell: pwsh
+        run: |
+          python --version
+          if (-not (Test-Path $env:LILISHOP_ADB)) { throw "adb 不存在: $env:LILISHOP_ADB" }
+          if (-not (Test-Path $env:LILISHOP_EMULATOR)) { throw "emulator 不存在: $env:LILISHOP_EMULATOR" }
+          if (-not (Test-Path $env:APPIUM_BIN)) { throw "appium 不存在: $env:APPIUM_BIN" }
+          if (-not (Test-Path $env:LILISHOP_APK)) { throw "APK 不存在: $env:LILISHOP_APK" }
+          python settings.py
+
+      - name: 安装依赖
+        shell: pwsh
+        run: python -m pip install -r requirements.txt
+
+      - name: 启动 AVD 并等待 boot_completed
+        shell: pwsh
+        run: |
+          # driver_util 内部：已在线则直接复用，否则 emulator -avd 拉起 + adb 等待 boot
+          python driver_util.py ensure-device
+          & $env:LILISHOP_ADB devices
+
+      - name: adb 安装 APK
+        shell: pwsh
+        run: |
+          # 含 UPDATE_INCOMPATIBLE 自动卸载重装、ABI 不匹配给出明确报错
+          python driver_util.py install-apk
+          & $env:LILISHOP_ADB shell pm list packages cn.lili.lilishop
+
+      - name: 启动 Appium Server
+        shell: pwsh
+        run: |
+          $status = curl.exe -s -m 3 "$env:LILISHOP_APPIUM_URL/status"
+          if (-not $status) {
+            # allow-insecure 必须带，否则首次切 WebView 时 chromedriver 自动下载被拒
+            Start-Process -FilePath $env:APPIUM_BIN `
+              -ArgumentList "server","--port","4723","--allow-insecure","uiautomator2:chromedriver_autodownload" `
+              -WindowStyle Hidden
+          }
+          for ($i = 0; $i -lt 45; $i++) {
+            $s = curl.exe -s -m 2 "$env:LILISHOP_APPIUM_URL/status"
+            if ($s) { Write-Host "Appium ready"; exit 0 }
+            Start-Sleep -Seconds 2
+          }
+          throw "Appium 90s 内未就绪"
+
+      - name: 执行 pytest（默认 smoke）
+        shell: pwsh
+        run: |
+          $marker = "${{ github.event.inputs.marker }}"
+          if (-not $marker) { $marker = "smoke" }
+          python -m pytest -m $marker -q --no-header `
+            --alluredir="reports/allure-results" --clean-alluredir `
+            --html="reports/${marker}_report.html" --self-contained-html
+
+      - name: 生成 Allure HTML（可选）
+        if: always()
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          if (Get-Command allure -ErrorAction SilentlyContinue) {
+            allure generate "reports/allure-results" -o "reports/allure-report" --clean
+          } else {
+            Write-Host "未安装 allure CLI，跳过 HTML 生成（原始结果仍在 reports/allure-results）"
+          }
+
+      - name: 上传报告与失败截图
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-e2e-report-${{ github.run_id }}
+          path: |
+            reports/
+            screenshots/
+            logs/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: 清理（关闭 Appium 与模拟器）
+        if: always()
+        shell: pwsh
+        run: |
+          # 只杀 appium 的 node 进程，不要动 runner 自身的 node
+          Get-CimInstance Win32_Process -Filter "Name='node.exe'" |
+            Where-Object { $_.CommandLine -like "*appium*" } |
+            ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+          & $env:LILISHOP_ADB -s $env:LILISHOP_UDID emu kill 2>$null

@@ -1,0 +1,13 @@
+12:59:05 | INFO  | 点击 tab: 我的
+12:59:06 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:18 | INFO  | 点击 tab: 我的
+12:59:20 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:21 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:25 | INFO  | 切到 WebView: pages/passport/login[11]
+12:59:39 | INFO  | back 退回 tabbar（第 1 次）
+12:59:45 | INFO  | back 退回 tabbar（第 2 次）
+12:59:48 | INFO  | 点击 tab: 我的
+13:00:06 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:00:08 | INFO  | 切到 WebView: pages/passport/login[5]
+13:00:11 | INFO  | 输入框[0] <- 13011111111
+13:00:11 | INFO  | 已勾选同意协议

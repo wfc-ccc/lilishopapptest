@@ -1,0 +1,6 @@
+INFO     lilishop:base_page.py:261 点击 tab: 首页
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:base_page.py:261 点击 tab: 首页
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 首页 DOM 体积 =====

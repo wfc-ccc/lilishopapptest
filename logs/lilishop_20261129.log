@@ -1,0 +1,1119 @@
+11:01:41 | INFO  | ================================================================
+11:01:41 | INFO  | 被测设备: AVD Lilishop_API30
+11:01:41 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+11:01:41 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+11:01:41 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+11:01:41 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+11:01:41 | INFO  | ================================================================
+11:02:00 | INFO  | ================================================================
+11:02:00 | INFO  | 被测设备: AVD Lilishop_API30
+11:02:00 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+11:02:00 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+11:02:00 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+11:02:00 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+11:02:00 | INFO  | ================================================================
+11:02:01 | INFO  | 匿名客户端就绪，uuid=2c3f60b1-c1d5-4ce3-9e55-1107cb4bdf40
+11:02:01 | INFO  | 
+11:02:01 | INFO  | ===== 响应壳契约: 商品搜索 =====
+11:02:02 | INFO  | 
+11:02:02 | INFO  | ===== 响应壳契约: 热搜词 =====
+11:02:02 | INFO  | 
+11:02:02 | INFO  | ===== 响应壳契约: 一级分类 =====
+11:02:02 | INFO  | 
+11:02:02 | INFO  | ===== 错误响应壳契约 =====
+11:02:02 | INFO  | 
+11:02:02 | INFO  | ===== 列表字段类型 =====
+11:02:03 | INFO  | 
+11:02:03 | INFO  | ===== 价格合理性抽样 =====
+11:02:03 | INFO  | 
+11:02:03 | INFO  | ===== 分页数学一致性 =====
+11:02:04 | INFO  | 
+11:02:04 | INFO  | ===== 超出末页 =====
+11:02:05 | INFO  | 
+11:02:05 | INFO  | ===== 一级分类 =====
+11:02:05 | INFO  | 
+11:02:05 | INFO  | ===== 本地假服务器注入读超时 =====
+11:02:06 | INFO  | 
+11:02:06 | INFO  | ===== 伪造 token =====
+11:02:07 | INFO  | 
+11:02:07 | INFO  | ===== 重复 pageSize 参数 =====
+11:02:07 | INFO  | 
+11:02:07 | INFO  | ===== 20 并发搜索 =====
+11:02:11 | INFO  | 
+11:02:11 | INFO  | ===== 搜索接口耗时采样 =====
+11:02:13 | INFO  | 
+11:02:13 | INFO  | ===== 详情接口耗时 =====
+11:02:14 | INFO  | 
+11:02:14 | INFO  | ===== GET /goods/goods/search 默认分页 =====
+11:02:14 | INFO  | 
+11:02:14 | INFO  | ===== 关键词搜索: 手机 =====
+11:02:14 | INFO  | 
+11:02:14 | INFO  | ===== 翻页去重校验 =====
+11:02:25 | INFO  | 
+11:02:25 | INFO  | ===== 无结果关键词 =====
+11:02:25 | INFO  | 
+11:02:25 | INFO  | ===== GET /goods/goods/get/2125864897761988610 =====
+11:02:25 | INFO  | 
+11:02:25 | INFO  | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+11:02:25 | INFO  | 
+11:02:25 | INFO  | ===== GET /goods/goods/hot-words =====
+11:02:25 | INFO  | 
+11:02:25 | INFO  | ===== 搜索 ↔ 详情 一致 =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== pageSize=abc =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== 错误信息泄露检查 =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== 200 字关键词 =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== 不存在的商品 id =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== 不存在的 sku =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== smsLogin 缺 uuid =====
+11:02:26 | INFO  | 
+11:02:26 | INFO  | ===== 公开接口无 uuid =====
+11:02:27 | INFO  | 
+11:02:27 | INFO  | ===== 匿名访问 /trade/carts/all =====
+11:02:27 | INFO  | 
+11:02:27 | INFO  | ===== 匿名访问 /trade/carts/count =====
+11:02:27 | INFO  | 
+11:02:27 | INFO  | ===== 匿名访问 /order/order =====
+11:02:27 | INFO  | 
+11:02:27 | INFO  | ===== 匿名访问 /passport/member =====
+11:02:27 | INFO  | 
+11:02:27 | INFO  | ===== 关键词矩阵: kw-hit-phone (手机) =====
+11:02:28 | INFO  | 
+11:02:28 | INFO  | ===== 关键词矩阵: kw-hit-luohanguo (罗汉果) =====
+11:02:28 | INFO  | 
+11:02:28 | INFO  | ===== 关键词矩阵: kw-hit-lipstick (口红) =====
+11:02:28 | INFO  | 
+11:02:28 | INFO  | ===== 关键词矩阵: kw-hit-tablet (平板电脑) =====
+11:02:28 | INFO  | 
+11:02:28 | INFO  | ===== 关键词矩阵: kw-empty-random (zzzz_no_such_goods_9x7) =====
+11:02:29 | INFO  | 
+11:02:29 | INFO  | ===== 分页矩阵: size-0 (page=1 size=0) =====
+11:02:29 | INFO  | 
+11:02:29 | INFO  | ===== 分页矩阵: size-1 (page=1 size=1) =====
+11:02:29 | INFO  | 
+11:02:29 | INFO  | ===== 分页矩阵: size-100 (page=1 size=100) =====
+11:02:32 | INFO  | 
+11:02:32 | INFO  | ===== 分页矩阵: size-101 (page=1 size=101) =====
+11:02:34 | INFO  | 
+11:02:34 | INFO  | ===== 分页矩阵: size-1000 (page=1 size=1000) =====
+11:02:36 | INFO  | 
+11:02:36 | INFO  | ===== 分页矩阵: page-0 (page=0 size=10) =====
+11:02:36 | INFO  | 
+11:02:36 | INFO  | ===== 分页矩阵: page-negative (page=-1 size=10) =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 分页矩阵: page-out-of-range (page=999999 size=10) =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 分页矩阵: size-not-number (page=1 size=abc) =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 分页矩阵: page-not-number (page=abc size=10) =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: sql-quote — SQL 注入（引号闭合） =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: sql-union — SQL 注入（联合查询） =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: path-traversal — 路径穿越 =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: xss-script — 反射型 XSS =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: null-byte — 空字节截断 =====
+11:02:37 | INFO  | 
+11:02:37 | INFO  | ===== 注入: huge-number — 长整型溢出 / 越界查询 =====
+11:02:38 | INFO  | 
+11:02:38 | INFO  | ===== 注入: emoji — 多字节字符编码异常 =====
+11:02:38 | INFO  | 
+11:02:38 | INFO  | ===== 注入: uuid-zero — 合法格式但无对应数据 =====
+11:02:38 | INFO  | 
+11:02:38 | INFO  | ===== 热搜词可搜索率 =====
+11:02:39 | INFO  | 热搜词命中率 60%，未命中: ['薯条', 'AABB']
+11:04:17 | INFO  | ================================================================
+11:04:17 | INFO  | 被测设备: UDID emulator-5554
+11:04:17 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+11:04:17 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+11:04:17 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+11:04:17 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+11:04:17 | INFO  | ================================================================
+11:04:32 | INFO  | Appium 会话已创建: 062af1fc-bba4-46a0-9d83-af76bbcc26ba
+11:04:32 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+11:04:50 | INFO  | 点击 tab: 首页
+11:05:12 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:05:12 | INFO  | 
+11:05:12 | INFO  | ===== 读取原生 tabbar =====
+11:05:13 | INFO  | Appium 会话已关闭
+11:05:26 | INFO  | ================================================================
+11:05:26 | INFO  | 被测设备: UDID emulator-5554
+11:05:26 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+11:05:26 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+11:05:26 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+11:05:26 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+11:05:26 | INFO  | ================================================================
+11:05:26 | INFO  | 匿名客户端就绪，uuid=ad7619de-a572-4b5b-9c2d-d81ee4bce0cc
+11:05:26 | INFO  | 
+11:05:26 | INFO  | ===== GET /goods/goods/search 默认分页 =====
+11:05:27 | INFO  | 
+11:05:27 | INFO  | ===== GET /goods/goods/get/2125864897761988610 =====
+11:05:27 | INFO  | 
+11:05:27 | INFO  | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+11:05:34 | INFO  | Appium 会话已创建: 6129b3d4-69d0-4af7-a42d-0e0ddae36b7c
+11:05:34 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+11:05:52 | INFO  | 点击 tab: 我的
+11:06:03 | INFO  | 切到 WebView: pages/tabbar/user/my[2]
+11:06:14 | INFO  | 点击 tab: 我的
+11:06:16 | INFO  | 切到 WebView: pages/tabbar/user/my[2]
+11:06:17 | INFO  | 切到 WebView: pages/tabbar/user/my[2]
+11:06:32 | INFO  | back 退回 tabbar（第 1 次）
+11:06:33 | INFO  | 点击 tab: 我的
+11:06:36 | INFO  | 切到 WebView: pages/tabbar/user/my[2]
+11:07:04 | INFO  | 点击 tab: 首页
+11:07:05 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:07:05 | INFO  | 
+11:07:05 | INFO  | ===== 搜索关键词: 手机 =====
+11:07:14 | INFO  | 点击 tab: 首页
+11:07:16 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:07:17 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:07:33 | WARNING | 首页搜索入口不可用（Message: 以下文案都点不到: ['搜索']
+），改用分类页入口
+11:07:42 | INFO  | 点击 tab: 分类
+11:08:09 | WARNING | 分类: 未等到路由 pages/tabbar/category/category，重启 App 后重试
+11:08:09 | INFO  | 重启 App（恢复干净的初始状态）
+11:08:21 | INFO  | 点击 tab: 分类
+11:08:33 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+11:08:34 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+11:08:37 | INFO  | 切到 WebView: pages/navigation/search/searchPage[3]
+11:08:39 | INFO  | 切到 WebView: pages/navigation/search/searchPage[3]
+11:08:39 | INFO  | 输入框[0] <- 手机
+11:08:40 | INFO  | 回车提交
+11:08:40 | INFO  | 搜索提交: 手机
+11:08:52 | INFO  | 点击 tab: 首页
+11:08:54 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:08:54 | INFO  | 
+11:08:54 | INFO  | ===== 冷启动 App =====
+11:08:54 | INFO  | 重启 App（恢复干净的初始状态）
+11:09:13 | INFO  | 点击 tab: 首页
+11:09:23 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:23 | INFO  | 
+11:09:23 | INFO  | ===== 校验首页渲染 =====
+11:09:32 | INFO  | 点击 tab: 首页
+11:09:34 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:34 | INFO  | 
+11:09:34 | INFO  | ===== 校验前台 Activity =====
+11:09:44 | INFO  | 点击 tab: 首页
+11:09:46 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:46 | INFO  | 
+11:09:46 | INFO  | ===== 读取原生 tabbar =====
+11:09:56 | INFO  | 点击 tab: 首页
+11:09:58 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:09:58 | INFO  | 
+11:09:58 | INFO  | ===== 检查上下文列表 =====
+11:10:09 | INFO  | 点击 tab: 首页
+11:10:11 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:20 | INFO  | 点击 tab: 首页
+11:10:22 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:22 | INFO  | 
+11:10:22 | INFO  | ===== 首页内容断言 =====
+11:10:32 | INFO  | 点击 tab: 首页
+11:10:34 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:43 | INFO  | 点击 tab: 首页
+11:10:45 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:45 | INFO  | 
+11:10:45 | INFO  | ===== 首页 DOM 体积 =====
+11:10:54 | INFO  | 点击 tab: 首页
+11:10:56 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:10:56 | INFO  | 
+11:10:56 | INFO  | ===== 切到分类 =====
+11:11:05 | INFO  | 点击 tab: 分类
+11:11:11 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+11:11:12 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+11:11:24 | INFO  | 点击 tab: 首页
+11:11:26 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:11:26 | INFO  | 
+11:11:26 | INFO  | ===== 切到购物车 =====
+11:11:35 | INFO  | 点击 tab: 购物车
+11:11:40 | INFO  | 切到 WebView: pages/tabbar/cart/cartList[3]
+11:11:49 | INFO  | 点击 tab: 首页
+11:11:51 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:11:51 | INFO  | 
+11:11:51 | INFO  | ===== 切到我的 =====
+11:12:03 | INFO  | 点击 tab: 我的
+11:12:08 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:12:19 | INFO  | 点击 tab: 首页
+11:12:21 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:12:21 | INFO  | 
+11:12:21 | INFO  | ===== tab 往返 分类 → 我的 → 首页 =====
+11:12:31 | INFO  | 点击 tab: 分类
+11:12:33 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+11:12:44 | INFO  | 点击 tab: 我的
+11:12:46 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:12:56 | INFO  | 点击 tab: 首页
+11:12:58 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:12:59 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+11:13:01 | INFO  | Appium 会话已关闭
+11:13:52 | INFO  | 点击 tab: 我的
+11:14:06 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:14:08 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:14:17 | INFO  | 切到 WebView: pages/passport/login[5]
+11:15:30 | INFO  | ================================================================
+11:15:30 | INFO  | 被测设备: UDID emulator-5554
+11:15:30 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+11:15:30 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+11:15:30 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+11:15:30 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+11:15:30 | INFO  | ================================================================
+11:15:36 | INFO  | Appium 会话已创建: 2f3edfa0-2124-4b40-84ea-e4f3d8d7fc6f
+11:15:36 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+11:16:32 | INFO  | back 退回 tabbar（第 1 次）
+11:16:35 | INFO  | 点击 tab: 我的
+11:16:51 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:17:02 | INFO  | 点击 tab: 我的
+11:17:04 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:17:05 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:17:09 | INFO  | 切到 WebView: pages/passport/login[6]
+11:17:23 | INFO  | back 退回 tabbar（第 1 次）
+11:17:29 | INFO  | back 退回 tabbar（第 2 次）
+11:17:33 | INFO  | 点击 tab: 我的
+11:17:51 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:17:52 | INFO  | 切到 WebView: pages/passport/login[5]
+11:17:54 | INFO  | 输入框[0] <- 13011111111
+11:18:10 | WARNING | 未检测到验证码输入框/倒计时，仍尝试填写（测试环境可能直接回填 111111）
+11:18:26 | WARNING | 第 2 个可见输入框不可用，改用 placeholder 兜底
+11:18:44 | INFO  | Appium 会话已关闭
+11:19:29 | INFO  | back 退回 tabbar（第 1 次）
+11:19:31 | INFO  | 点击 tab: 我的
+11:19:47 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:19:49 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:19:52 | INFO  | 切到 WebView: pages/passport/login[7]
+11:19:54 | INFO  | 输入框[0] <- 13011111111
+11:20:57 | INFO  | back 退回 tabbar（第 1 次）
+11:21:02 | INFO  | back 退回 tabbar（第 2 次）
+11:21:06 | INFO  | 点击 tab: 我的
+11:21:22 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:21:23 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:21:27 | INFO  | 切到 WebView: pages/passport/login[8]
+11:21:28 | INFO  | 输入框[0] <- 13011111111
+11:22:18 | INFO  | back 退回 tabbar（第 1 次）
+11:22:24 | INFO  | back 退回 tabbar（第 2 次）
+11:22:27 | INFO  | 点击 tab: 我的
+11:22:43 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:22:45 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:22:48 | INFO  | 切到 WebView: pages/passport/login[9]
+11:22:50 | INFO  | 输入框[0] <- 13011111111
+11:23:45 | INFO  | back 退回 tabbar（第 1 次）
+11:23:51 | INFO  | back 退回 tabbar（第 2 次）
+11:23:54 | INFO  | 点击 tab: 我的
+11:24:11 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:24:12 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+11:24:16 | INFO  | 切到 WebView: pages/passport/login[10]
+11:24:22 | INFO  | 输入框[0] <- 13011111111
+11:24:23 | INFO  | 输入框[1] <- 123456
+11:24:42 | INFO  | back 退回 tabbar（第 1 次）
+11:24:48 | INFO  | back 退回 tabbar（第 2 次）
+11:24:52 | INFO  | 点击 tab: 我的
+11:25:10 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:57:39 | INFO  | ================================================================
+12:57:39 | INFO  | 被测设备: UDID emulator-5554
+12:57:39 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+12:57:39 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+12:57:39 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+12:57:39 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+12:57:39 | INFO  | ================================================================
+12:57:44 | INFO  | ================================================================
+12:57:44 | INFO  | 被测设备: UDID emulator-5554
+12:57:44 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+12:57:44 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+12:57:44 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+12:57:44 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+12:57:44 | INFO  | ================================================================
+12:57:45 | INFO  | 匿名客户端就绪，uuid=6be72133-dbf4-467f-be0f-383ecd62a693
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== pageSize=abc =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== 错误信息泄露检查 =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== 200 字关键词 =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== 不存在的商品 id =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== 不存在的 sku =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== smsLogin 缺 uuid =====
+12:57:45 | INFO  | 
+12:57:45 | INFO  | ===== 公开接口无 uuid =====
+12:57:46 | INFO  | 
+12:57:46 | INFO  | ===== 匿名访问 /trade/carts/all =====
+12:57:46 | INFO  | 
+12:57:46 | INFO  | ===== 匿名访问 /trade/carts/count =====
+12:57:46 | INFO  | 
+12:57:46 | INFO  | ===== 匿名访问 /order/order =====
+12:57:46 | INFO  | 
+12:57:46 | INFO  | ===== 匿名访问 /passport/member =====
+12:57:57 | INFO  | ================================================================
+12:57:57 | INFO  | 被测设备: UDID emulator-5554
+12:57:57 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+12:57:57 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+12:57:57 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+12:57:57 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+12:57:57 | INFO  | ================================================================
+12:58:04 | INFO  | Appium 会话已创建: 37e21d90-b841-455d-8dc5-b7804ee21cf0
+12:58:04 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+12:58:25 | INFO  | 点击 tab: 首页
+12:58:41 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+12:58:41 | INFO  | 
+12:58:41 | INFO  | ===== 我的页登录态结构 =====
+12:58:52 | INFO  | 点击 tab: 我的
+12:58:54 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:05 | INFO  | 点击 tab: 我的
+12:59:06 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:18 | INFO  | 点击 tab: 我的
+12:59:20 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:21 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+12:59:25 | INFO  | 切到 WebView: pages/passport/login[11]
+12:59:39 | INFO  | back 退回 tabbar（第 1 次）
+12:59:45 | INFO  | back 退回 tabbar（第 2 次）
+12:59:48 | INFO  | 点击 tab: 我的
+13:00:06 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:00:08 | INFO  | 切到 WebView: pages/passport/login[5]
+13:00:11 | INFO  | 输入框[0] <- 13011111111
+13:00:11 | INFO  | 已勾选同意协议
+13:00:26 | INFO  | back 退回 tabbar（第 1 次）
+13:00:28 | INFO  | 点击 tab: 首页
+13:00:30 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:00:30 | INFO  | 
+13:00:30 | INFO  | ===== 进入登录页 =====
+13:00:42 | INFO  | 点击 tab: 我的
+13:00:44 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:00:55 | INFO  | 点击 tab: 我的
+13:00:57 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:00:58 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:01:02 | INFO  | 切到 WebView: pages/passport/login[12]
+13:01:15 | INFO  | back 退回 tabbar（第 1 次）
+13:01:18 | INFO  | 点击 tab: 首页
+13:01:36 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:01:36 | INFO  | 
+13:01:36 | INFO  | ===== 图形验证码检测 =====
+13:01:46 | INFO  | 点击 tab: 我的
+13:01:50 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:01 | INFO  | 点击 tab: 我的
+13:02:05 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:08 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:02:13 | INFO  | 切到 WebView: pages/passport/login[13]
+13:02:15 | ERROR | 用例失败，已截图: D:\Program Files\pythen12\tode\lilishopapptest\screenshots\FAIL_testcases_test_login_TestLoginGuard_test_graphic_captcha_is_reported_explicitly.png
+13:02:19 | ERROR | 页面快照: D:\Program Files\pythen12\tode\lilishopapptest\logs\testcases_test_login_TestLoginGuard_test_graphic_captcha_is_reported_explicitly_page.html
+上下文: {"context": "WEBVIEW_cn.lili.lilishop", "contexts": ["NATIVE_APP", "WEBVIEW_cn.lili.lilishop"], "titles": ["pages/tabbar/user/my[4]", "pages/tabbar/home/index[1]", "pages/tabbar/category/category[2]", "pages/tabbar/cart/cartList[3]", "pages/passport/login[13]", "pages/passport/login[5]", "View"]}
+13:02:21 | INFO  | Appium 会话已关闭
+13:10:05 | INFO  | ================================================================
+13:10:05 | INFO  | 被测设备: UDID emulator-5554
+13:10:05 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+13:10:05 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+13:10:05 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+13:10:05 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+13:10:05 | INFO  | ================================================================
+13:10:11 | INFO  | Appium 会话已创建: 94696474-fca7-4258-91ed-7fe81e6846cb
+13:10:11 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+13:11:03 | INFO  | back 退回 tabbar（第 1 次）
+13:11:05 | INFO  | 点击 tab: 首页
+13:11:22 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:11:22 | INFO  | 
+13:11:22 | INFO  | ===== 图形验证码检测 =====
+13:11:31 | INFO  | 点击 tab: 我的
+13:11:33 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:11:43 | INFO  | 点击 tab: 我的
+13:11:45 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:11:46 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:11:50 | INFO  | 切到 WebView: pages/passport/login[14]
+13:11:51 | INFO  | Appium 会话已关闭
+13:12:20 | INFO  | ================================================================
+13:12:20 | INFO  | 被测设备: UDID emulator-5554
+13:12:20 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+13:12:20 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+13:12:20 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+13:12:20 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+13:12:20 | INFO  | ================================================================
+13:12:27 | INFO  | Appium 会话已创建: 5762415e-a72b-49e4-ad53-3b800e2e4c6c
+13:12:27 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+13:13:20 | INFO  | back 退回 tabbar（第 1 次）
+13:13:21 | INFO  | 点击 tab: 首页
+13:13:37 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:13:37 | INFO  | 
+13:13:37 | INFO  | ===== 图形验证码检测 =====
+13:13:47 | INFO  | 点击 tab: 我的
+13:13:49 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:13:59 | INFO  | 点击 tab: 我的
+13:14:01 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:14:02 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:14:06 | INFO  | 切到 WebView: pages/passport/login[15]
+13:14:07 | INFO  | 输入框[0] <- 13011111111
+13:14:07 | INFO  | 已勾选同意协议
+13:14:09 | INFO  | Appium 会话已关闭
+13:14:22 | INFO  | ================================================================
+13:14:22 | INFO  | 被测设备: UDID emulator-5554
+13:14:22 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+13:14:22 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+13:14:22 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+13:14:22 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+13:14:22 | INFO  | ================================================================
+13:14:22 | INFO  | 匿名客户端就绪，uuid=2ebe0e74-4cb7-4021-9799-f27ea2dc98ff
+13:14:22 | INFO  | 
+13:14:22 | INFO  | ===== GET /goods/goods/search 默认分页 =====
+13:14:23 | INFO  | 
+13:14:23 | INFO  | ===== GET /goods/goods/get/2125864897761988610 =====
+13:14:23 | INFO  | 
+13:14:23 | INFO  | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+13:14:30 | INFO  | Appium 会话已创建: 589f4c1a-f817-4c37-a4fb-1e2cc961ddac
+13:14:30 | INFO  | 设备模式: UDID 直连 (Lilishop_API30)
+13:15:22 | INFO  | back 退回 tabbar（第 1 次）
+13:15:28 | INFO  | back 退回 tabbar（第 2 次）
+13:15:32 | INFO  | 点击 tab: 我的
+13:15:48 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:15:58 | INFO  | 点击 tab: 我的
+13:16:01 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:16:03 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:16:07 | INFO  | 切到 WebView: pages/passport/login[16]
+13:16:22 | INFO  | back 退回 tabbar（第 1 次）
+13:16:28 | INFO  | back 退回 tabbar（第 2 次）
+13:16:29 | INFO  | 点击 tab: 我的
+13:16:47 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:16:49 | INFO  | 切到 WebView: pages/passport/login[5]
+13:16:59 | INFO  | 点击 tab: 首页
+13:17:01 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:17:01 | INFO  | 
+13:17:01 | INFO  | ===== 搜索关键词: 手机 =====
+13:17:11 | INFO  | 点击 tab: 首页
+13:17:13 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:17:15 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:17:30 | WARNING | 首页搜索入口不可用（Message: 以下文案都点不到: ['搜索']
+），改用分类页入口
+13:17:40 | INFO  | 点击 tab: 分类
+13:17:45 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+13:17:46 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+13:17:50 | INFO  | 切到 WebView: pages/navigation/search/searchPage[17]
+13:17:51 | INFO  | 切到 WebView: pages/navigation/search/searchPage[17]
+13:17:52 | INFO  | 输入框[0] <- 手机
+13:17:52 | INFO  | 回车提交
+13:17:52 | INFO  | 搜索提交: 手机
+13:18:07 | INFO  | back 退回 tabbar（第 1 次）
+13:18:13 | INFO  | back 退回 tabbar（第 2 次）
+13:18:19 | INFO  | back 退回 tabbar（第 3 次）
+13:18:22 | INFO  | 点击 tab: 首页
+13:18:40 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:18:40 | INFO  | 
+13:18:40 | INFO  | ===== 冷启动 App =====
+13:18:40 | INFO  | 重启 App（恢复干净的初始状态）
+13:19:00 | INFO  | 点击 tab: 首页
+13:19:09 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:19:09 | INFO  | 
+13:19:09 | INFO  | ===== 校验首页渲染 =====
+13:19:18 | INFO  | 点击 tab: 首页
+13:19:20 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:19:20 | INFO  | 
+13:19:20 | INFO  | ===== 校验前台 Activity =====
+13:19:29 | INFO  | 点击 tab: 首页
+13:19:31 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:19:31 | INFO  | 
+13:19:31 | INFO  | ===== 读取原生 tabbar =====
+13:19:41 | INFO  | 点击 tab: 首页
+13:19:43 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:19:43 | INFO  | 
+13:19:43 | INFO  | ===== 检查上下文列表 =====
+13:19:52 | INFO  | 点击 tab: 首页
+13:19:54 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:03 | INFO  | 点击 tab: 首页
+13:20:05 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:05 | INFO  | 
+13:20:05 | INFO  | ===== 首页内容断言 =====
+13:20:13 | INFO  | 点击 tab: 首页
+13:20:15 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:23 | INFO  | 点击 tab: 首页
+13:20:25 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:25 | INFO  | 
+13:20:25 | INFO  | ===== 首页 DOM 体积 =====
+13:20:35 | INFO  | 点击 tab: 首页
+13:20:37 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:37 | INFO  | 
+13:20:37 | INFO  | ===== 切到分类 =====
+13:20:46 | INFO  | 点击 tab: 分类
+13:20:52 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+13:20:53 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+13:21:06 | INFO  | 点击 tab: 首页
+13:21:08 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:21:08 | INFO  | 
+13:21:08 | INFO  | ===== 切到购物车 =====
+13:21:18 | INFO  | 点击 tab: 购物车
+13:21:23 | INFO  | 切到 WebView: pages/tabbar/cart/cartList[3]
+13:21:34 | INFO  | 点击 tab: 首页
+13:21:36 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:21:36 | INFO  | 
+13:21:36 | INFO  | ===== 切到我的 =====
+13:21:47 | INFO  | 点击 tab: 我的
+13:21:52 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:22:03 | INFO  | 点击 tab: 首页
+13:22:05 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:22:05 | INFO  | 
+13:22:05 | INFO  | ===== tab 往返 分类 → 我的 → 首页 =====
+13:22:17 | INFO  | 点击 tab: 分类
+13:22:19 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
+13:22:31 | INFO  | 点击 tab: 我的
+13:22:33 | INFO  | 切到 WebView: pages/tabbar/user/my[4]
+13:22:43 | INFO  | 点击 tab: 首页
+13:22:45 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:22:47 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:22:48 | INFO  | Appium 会话已关闭
+14:18:13 | INFO  | ================================================================
+14:18:13 | INFO  | 被测设备: AVD Lilishop_API30
+14:18:13 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:18:13 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:18:13 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:18:13 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:18:13 | INFO  | ================================================================
+14:18:18 | INFO  | ================================================================
+14:18:18 | INFO  | 被测设备: AVD Lilishop_API30
+14:18:18 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:18:18 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:18:18 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:18:18 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:18:18 | INFO  | ================================================================
+14:18:36 | INFO  | ================================================================
+14:18:36 | INFO  | 被测设备: AVD Lilishop_API30
+14:18:36 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:18:36 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:18:36 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:18:36 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:18:36 | INFO  | ================================================================
+14:19:36 | INFO  | ================================================================
+14:19:36 | INFO  | 被测设备: AVD Lilishop_API30
+14:19:36 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:19:36 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:19:36 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:19:36 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:19:36 | INFO  | ================================================================
+14:30:17 | INFO  | ================================================================
+14:30:17 | INFO  | 被测设备: AVD Lilishop_API30
+14:30:17 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:30:17 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:30:17 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:30:17 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:30:17 | INFO  | ================================================================
+14:30:18 | INFO  | 匿名客户端就绪，uuid=0136c3c6-1ccf-4354-83f5-de533886c7ce
+14:30:19 | INFO  | 
+14:30:19 | INFO  | ===== GET /goods/category/get/0 结构校验 =====
+14:30:28 | INFO  | 
+14:30:28 | INFO  | ===== 下钻分类: 数码办公 =====
+14:30:28 | INFO  | 
+14:30:28 | INFO  | ===== 下钻分类: 家用电器 =====
+14:30:29 | INFO  | 
+14:30:29 | INFO  | ===== 分类筛选收敛性校验 =====
+14:30:29 | INFO  | 
+14:30:29 | INFO  | ===== GET /goods/goods/search/related 筛选聚合 =====
+14:30:31 | INFO  | 
+14:30:31 | INFO  | ===== 详情 skuList 一致性 =====
+14:30:31 | INFO  | 
+14:30:31 | INFO  | ===== SKU 接口 vs 详情一致性 =====
+14:30:31 | INFO  | 
+14:30:31 | INFO  | ===== GET /goods/goods/hot-words =====
+14:30:31 | INFO  | 
+14:30:31 | INFO  | ===== 匿名写操作: 加购 POST /trade/carts =====
+14:30:31 | INFO  | 
+14:30:31 | INFO  | ===== 匿名写操作: 改购物车数量 POST /trade/carts/sku/num/probe-sku =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名写操作: 勾选购物车 POST /trade/carts/sku/checked/probe-sku =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名写操作: 删除购物车 DELETE /trade/carts/sku/remove =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名写操作: 创建交易 POST /trade/carts/create/trade =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名写操作: 取消订单 POST /order/order/probe-order-1/cancel =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名读操作: 结算参数 /trade/carts/checked =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 匿名读操作: 订单详情 /order/order/probe-order-1 =====
+14:30:32 | INFO  | 
+14:30:32 | INFO  | ===== 伪造 token 访问购物车 =====
+14:30:56 | INFO  | ================================================================
+14:30:56 | INFO  | 被测设备: AVD Lilishop_API30
+14:30:56 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:30:56 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:30:56 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:30:56 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:30:56 | INFO  | ================================================================
+14:30:57 | INFO  | 匿名客户端就绪，uuid=5fa6ca5c-1da1-4bee-8ca0-77f8d787cab2
+14:30:57 | INFO  | 
+14:30:57 | INFO  | ===== GET /goods/category/get/0 结构校验 =====
+14:30:57 | INFO  | 
+14:30:57 | INFO  | ===== 下钻分类: 数码办公 =====
+14:30:57 | INFO  | 
+14:30:57 | INFO  | ===== 下钻分类: 家用电器 =====
+14:30:58 | INFO  | 
+14:30:58 | INFO  | ===== 分类筛选收敛性校验 =====
+14:30:58 | INFO  | 
+14:30:58 | INFO  | ===== GET /goods/goods/search/related 筛选聚合 =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== 详情 skuList 一致性 =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== SKU 接口 vs 详情一致性 =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== GET /goods/goods/hot-words =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== 匿名写操作: 加购 POST /trade/carts =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== 匿名写操作: 改购物车数量 POST /trade/carts/sku/num/probe-sku =====
+14:31:00 | INFO  | 
+14:31:00 | INFO  | ===== 匿名写操作: 勾选购物车 POST /trade/carts/sku/checked/probe-sku =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 匿名写操作: 删除购物车 DELETE /trade/carts/sku/remove =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 匿名写操作: 创建交易 POST /trade/carts/create/trade =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 匿名写操作: 取消订单 POST /order/order/probe-order-1/cancel =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 匿名读操作: 结算参数 /trade/carts/checked =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 匿名读操作: 订单详情 /order/order/probe-order-1 =====
+14:31:01 | INFO  | 
+14:31:01 | INFO  | ===== 伪造 token 访问购物车 =====
+14:31:08 | INFO  | ================================================================
+14:31:08 | INFO  | 被测设备: AVD Lilishop_API30
+14:31:08 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:31:08 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:31:08 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:31:08 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:31:08 | INFO  | ================================================================
+14:31:09 | INFO  | 匿名客户端就绪，uuid=04915c68-05c4-41c7-8380-acf16d6512c3
+14:31:09 | INFO  | 
+14:31:09 | INFO  | ===== 匿名写操作: 加购 POST /trade/carts =====
+14:31:09 | INFO  | 
+14:31:09 | INFO  | ===== 匿名写操作: 改购物车数量 POST /trade/carts/sku/num/probe-sku =====
+14:31:09 | INFO  | 
+14:31:09 | INFO  | ===== 匿名写操作: 勾选购物车 POST /trade/carts/sku/checked/probe-sku =====
+14:31:09 | INFO  | 
+14:31:09 | INFO  | ===== 匿名写操作: 删除购物车 DELETE /trade/carts/sku/remove =====
+14:31:09 | INFO  | 
+14:31:09 | INFO  | ===== 匿名写操作: 创建交易 POST /trade/carts/create/trade =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 匿名写操作: 取消订单 POST /order/order/probe-order-1/cancel =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 匿名读操作: 结算参数 /trade/carts/checked =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 匿名读操作: 订单详情 /order/order/probe-order-1 =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 伪造 token 访问购物车 =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== GET /goods/category/get/0 结构校验 =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 下钻分类: 数码办公 =====
+14:31:10 | INFO  | 
+14:31:10 | INFO  | ===== 下钻分类: 家用电器 =====
+14:31:11 | INFO  | 
+14:31:11 | INFO  | ===== 分类筛选收敛性校验 =====
+14:31:11 | INFO  | 
+14:31:11 | INFO  | ===== GET /goods/goods/search/related 筛选聚合 =====
+14:31:12 | INFO  | 
+14:31:12 | INFO  | ===== 详情 skuList 一致性 =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== SKU 接口 vs 详情一致性 =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== GET /goods/goods/hot-words =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== 响应壳契约: 商品搜索 =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== 响应壳契约: 热搜词 =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== 响应壳契约: 一级分类 =====
+14:31:13 | INFO  | 
+14:31:13 | INFO  | ===== 错误响应壳契约 =====
+14:31:14 | INFO  | 
+14:31:14 | INFO  | ===== 列表字段类型 =====
+14:31:14 | INFO  | 
+14:31:14 | INFO  | ===== 价格合理性抽样 =====
+14:31:14 | INFO  | 
+14:31:14 | INFO  | ===== 分页数学一致性 =====
+14:31:15 | INFO  | 
+14:31:15 | INFO  | ===== 超出末页 =====
+14:31:16 | INFO  | 
+14:31:16 | INFO  | ===== 一级分类 =====
+14:31:16 | INFO  | 
+14:31:16 | INFO  | ===== 本地假服务器注入读超时 =====
+14:31:17 | INFO  | 
+14:31:17 | INFO  | ===== 伪造 token =====
+14:31:18 | INFO  | 
+14:31:18 | INFO  | ===== 重复 pageSize 参数 =====
+14:31:18 | INFO  | 
+14:31:18 | INFO  | ===== 20 并发搜索 =====
+14:31:22 | INFO  | 
+14:31:22 | INFO  | ===== 搜索接口耗时采样 =====
+14:31:24 | INFO  | 
+14:31:24 | INFO  | ===== 详情接口耗时 =====
+14:31:25 | INFO  | 
+14:31:25 | INFO  | ===== GET /goods/goods/search 默认分页 =====
+14:31:25 | INFO  | 
+14:31:25 | INFO  | ===== 关键词搜索: 手机 =====
+14:31:26 | INFO  | 
+14:31:26 | INFO  | ===== 翻页去重校验 =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== 无结果关键词 =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== GET /goods/goods/get/2125864897761988610 =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== GET /goods/goods/hot-words =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== 搜索 ↔ 详情 一致 =====
+14:31:33 | INFO  | 
+14:31:33 | INFO  | ===== pageSize=abc =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== 错误信息泄露检查 =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== 200 字关键词 =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== 不存在的商品 id =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== 不存在的 sku =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== smsLogin 缺 uuid =====
+14:31:34 | INFO  | 
+14:31:34 | INFO  | ===== 公开接口无 uuid =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 匿名访问 /trade/carts/all =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 匿名访问 /trade/carts/count =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 匿名访问 /order/order =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 匿名访问 /passport/member =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 关键词矩阵: kw-hit-phone (手机) =====
+14:31:35 | INFO  | 
+14:31:35 | INFO  | ===== 关键词矩阵: kw-hit-luohanguo (罗汉果) =====
+14:31:36 | INFO  | 
+14:31:36 | INFO  | ===== 关键词矩阵: kw-hit-lipstick (口红) =====
+14:31:36 | INFO  | 
+14:31:36 | INFO  | ===== 关键词矩阵: kw-hit-tablet (平板电脑) =====
+14:31:36 | INFO  | 
+14:31:36 | INFO  | ===== 关键词矩阵: kw-empty-random (zzzz_no_such_goods_9x7) =====
+14:31:36 | INFO  | 
+14:31:36 | INFO  | ===== 分页矩阵: size-0 (page=1 size=0) =====
+14:31:37 | INFO  | 
+14:31:37 | INFO  | ===== 分页矩阵: size-1 (page=1 size=1) =====
+14:31:37 | INFO  | 
+14:31:37 | INFO  | ===== 分页矩阵: size-100 (page=1 size=100) =====
+14:31:40 | INFO  | 
+14:31:40 | INFO  | ===== 分页矩阵: size-101 (page=1 size=101) =====
+14:31:43 | INFO  | 
+14:31:43 | INFO  | ===== 分页矩阵: size-1000 (page=1 size=1000) =====
+14:31:45 | INFO  | 
+14:31:45 | INFO  | ===== 分页矩阵: page-0 (page=0 size=10) =====
+14:31:46 | INFO  | 
+14:31:46 | INFO  | ===== 分页矩阵: page-negative (page=-1 size=10) =====
+14:31:46 | INFO  | 
+14:31:46 | INFO  | ===== 分页矩阵: page-out-of-range (page=999999 size=10) =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 分页矩阵: size-not-number (page=1 size=abc) =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 分页矩阵: page-not-number (page=abc size=10) =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: sql-quote — SQL 注入（引号闭合） =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: sql-union — SQL 注入（联合查询） =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: path-traversal — 路径穿越 =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: xss-script — 反射型 XSS =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: null-byte — 空字节截断 =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: huge-number — 长整型溢出 / 越界查询 =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: emoji — 多字节字符编码异常 =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 注入: uuid-zero — 合法格式但无对应数据 =====
+14:31:47 | INFO  | 
+14:31:47 | INFO  | ===== 热搜词可搜索率 =====
+14:31:48 | INFO  | 热搜词命中率 60%，未命中: ['薯条', 'AABB']
+14:32:04 | INFO  | ================================================================
+14:32:04 | INFO  | 被测设备: AVD Lilishop_API30
+14:32:04 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:32:04 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:32:04 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:32:04 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:32:04 | INFO  | ================================================================
+14:32:08 | INFO  | ================================================================
+14:32:08 | INFO  | 被测设备: AVD Lilishop_API30
+14:32:08 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:32:08 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:32:08 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:32:08 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:32:08 | INFO  | ================================================================
+14:32:12 | INFO  | ================================================================
+14:32:12 | INFO  | 被测设备: AVD Lilishop_API30
+14:32:12 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:32:12 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:32:12 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:32:12 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:32:12 | INFO  | ================================================================
+14:33:29 | INFO  | ================================================================
+14:33:29 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:29 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:29 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:29 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:29 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:29 | INFO  | ================================================================
+14:33:43 | INFO  | ================================================================
+14:33:43 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:43 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:43 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:43 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:43 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:43 | INFO  | ================================================================
+14:33:47 | INFO  | ================================================================
+14:33:47 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:47 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:47 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:47 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:47 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:47 | INFO  | ================================================================
+14:33:51 | INFO  | ================================================================
+14:33:51 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:51 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:51 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:51 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:51 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:51 | INFO  | ================================================================
+14:33:55 | INFO  | ================================================================
+14:33:55 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:55 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:55 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:55 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:55 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:55 | INFO  | ================================================================
+14:33:59 | INFO  | ================================================================
+14:33:59 | INFO  | 被测设备: AVD Lilishop_API30
+14:33:59 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:33:59 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:33:59 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:33:59 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:33:59 | INFO  | ================================================================
+14:34:03 | INFO  | ================================================================
+14:34:03 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:03 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:03 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:03 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:03 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:03 | INFO  | ================================================================
+14:34:07 | INFO  | ================================================================
+14:34:07 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:07 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:07 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:07 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:07 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:07 | INFO  | ================================================================
+14:34:11 | INFO  | ================================================================
+14:34:11 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:11 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:11 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:11 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:11 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:11 | INFO  | ================================================================
+14:34:15 | INFO  | ================================================================
+14:34:15 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:15 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:15 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:15 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:15 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:15 | INFO  | ================================================================
+14:34:19 | INFO  | ================================================================
+14:34:19 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:19 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:19 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:19 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:19 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:19 | INFO  | ================================================================
+14:34:23 | INFO  | ================================================================
+14:34:23 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:23 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:23 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:23 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:23 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:23 | INFO  | ================================================================
+14:34:27 | INFO  | ================================================================
+14:34:27 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:27 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:27 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:27 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:27 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:27 | INFO  | ================================================================
+14:34:31 | INFO  | ================================================================
+14:34:31 | INFO  | 被测设备: AVD Lilishop_API30
+14:34:31 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:34:31 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:34:31 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:34:31 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:34:31 | INFO  | ================================================================
+14:37:37 | INFO  | ================================================================
+14:37:37 | INFO  | 被测设备: AVD Lilishop_API30
+14:37:37 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:37:37 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:37:37 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:37:37 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:37:37 | INFO  | ================================================================
+14:37:39 | INFO  | 匿名客户端就绪，uuid=022df784-0d23-4889-a1fc-f12d4d08d3b9
+14:37:39 | INFO  | 
+14:37:39 | INFO  | ===== 匿名写操作: 加购 POST /trade/carts =====
+14:37:39 | INFO  | 
+14:37:39 | INFO  | ===== 匿名写操作: 改购物车数量 POST /trade/carts/sku/num/probe-sku =====
+14:37:39 | INFO  | 
+14:37:39 | INFO  | ===== 匿名写操作: 勾选购物车 POST /trade/carts/sku/checked/probe-sku =====
+14:37:39 | INFO  | 
+14:37:39 | INFO  | ===== 匿名写操作: 删除购物车 DELETE /trade/carts/sku/remove =====
+14:37:39 | INFO  | 
+14:37:39 | INFO  | ===== 匿名写操作: 创建交易 POST /trade/carts/create/trade =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 匿名写操作: 取消订单 POST /order/order/probe-order-1/cancel =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 匿名读操作: 结算参数 /trade/carts/checked =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 匿名读操作: 订单详情 /order/order/probe-order-1 =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 伪造 token 访问购物车 =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== GET /goods/category/get/0 结构校验 =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 下钻分类: 数码办公 =====
+14:37:40 | INFO  | 
+14:37:40 | INFO  | ===== 下钻分类: 家用电器 =====
+14:37:41 | INFO  | 
+14:37:41 | INFO  | ===== 分类筛选收敛性校验 =====
+14:37:41 | INFO  | 
+14:37:41 | INFO  | ===== GET /goods/goods/search/related 筛选聚合 =====
+14:37:43 | INFO  | 
+14:37:43 | INFO  | ===== 详情 skuList 一致性 =====
+14:37:43 | INFO  | 
+14:37:43 | INFO  | ===== SKU 接口 vs 详情一致性 =====
+14:37:43 | INFO  | 
+14:37:43 | INFO  | ===== GET /goods/goods/hot-words =====
+14:37:43 | INFO  | 
+14:37:43 | INFO  | ===== 响应壳契约: 商品搜索 =====
+14:37:43 | INFO  | 
+14:37:43 | INFO  | ===== 响应壳契约: 热搜词 =====
+14:37:44 | INFO  | 
+14:37:44 | INFO  | ===== 响应壳契约: 一级分类 =====
+14:37:44 | INFO  | 
+14:37:44 | INFO  | ===== 错误响应壳契约 =====
+14:37:44 | INFO  | 
+14:37:44 | INFO  | ===== 列表字段类型 =====
+14:37:44 | INFO  | 
+14:37:44 | INFO  | ===== 价格合理性抽样 =====
+14:37:45 | INFO  | 
+14:37:45 | INFO  | ===== 分页数学一致性 =====
+14:37:45 | INFO  | 
+14:37:45 | INFO  | ===== 超出末页 =====
+14:37:47 | INFO  | 
+14:37:47 | INFO  | ===== 一级分类 =====
+14:37:47 | INFO  | 
+14:37:47 | INFO  | ===== 本地假服务器注入读超时 =====
+14:37:48 | INFO  | 
+14:37:48 | INFO  | ===== 伪造 token =====
+14:37:48 | INFO  | 
+14:37:48 | INFO  | ===== 重复 pageSize 参数 =====
+14:37:49 | INFO  | 
+14:37:49 | INFO  | ===== 20 并发搜索 =====
+14:37:53 | INFO  | 
+14:37:53 | INFO  | ===== 搜索接口耗时采样 =====
+14:37:55 | INFO  | 
+14:37:55 | INFO  | ===== 详情接口耗时 =====
+14:37:55 | INFO  | 
+14:37:55 | INFO  | ===== GET /goods/goods/search 默认分页 =====
+14:37:56 | INFO  | 
+14:37:56 | INFO  | ===== 关键词搜索: 手机 =====
+14:37:57 | INFO  | 
+14:37:57 | INFO  | ===== 翻页去重校验 =====
+14:38:06 | INFO  | 
+14:38:06 | INFO  | ===== 无结果关键词 =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== GET /goods/goods/get/2125864897761988610 =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== GET /goods/goods/hot-words =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== 搜索 ↔ 详情 一致 =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== pageSize=abc =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== 错误信息泄露检查 =====
+14:38:07 | INFO  | 
+14:38:07 | INFO  | ===== 200 字关键词 =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== 不存在的商品 id =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== 不存在的 sku =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== smsLogin 缺 uuid =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== 公开接口无 uuid =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== 匿名访问 /trade/carts/all =====
+14:38:08 | INFO  | 
+14:38:08 | INFO  | ===== 匿名访问 /trade/carts/count =====
+14:38:09 | INFO  | 
+14:38:09 | INFO  | ===== 匿名访问 /order/order =====
+14:38:09 | INFO  | 
+14:38:09 | INFO  | ===== 匿名访问 /passport/member =====
+14:38:09 | INFO  | 
+14:38:09 | INFO  | ===== 关键词矩阵: kw-hit-phone (手机) =====
+14:38:09 | INFO  | 
+14:38:09 | INFO  | ===== 关键词矩阵: kw-hit-luohanguo (罗汉果) =====
+14:38:10 | INFO  | 
+14:38:10 | INFO  | ===== 关键词矩阵: kw-hit-lipstick (口红) =====
+14:38:10 | INFO  | 
+14:38:10 | INFO  | ===== 关键词矩阵: kw-hit-tablet (平板电脑) =====
+14:38:10 | INFO  | 
+14:38:10 | INFO  | ===== 关键词矩阵: kw-empty-random (zzzz_no_such_goods_9x7) =====
+14:38:11 | INFO  | 
+14:38:11 | INFO  | ===== 分页矩阵: size-0 (page=1 size=0) =====
+14:38:11 | INFO  | 
+14:38:11 | INFO  | ===== 分页矩阵: size-1 (page=1 size=1) =====
+14:38:11 | INFO  | 
+14:38:11 | INFO  | ===== 分页矩阵: size-100 (page=1 size=100) =====
+14:38:14 | INFO  | 
+14:38:14 | INFO  | ===== 分页矩阵: size-101 (page=1 size=101) =====
+14:38:17 | INFO  | 
+14:38:17 | INFO  | ===== 分页矩阵: size-1000 (page=1 size=1000) =====
+14:38:20 | INFO  | 
+14:38:20 | INFO  | ===== 分页矩阵: page-0 (page=0 size=10) =====
+14:38:20 | INFO  | 
+14:38:20 | INFO  | ===== 分页矩阵: page-negative (page=-1 size=10) =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 分页矩阵: page-out-of-range (page=999999 size=10) =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 分页矩阵: size-not-number (page=1 size=abc) =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 分页矩阵: page-not-number (page=abc size=10) =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: sql-quote — SQL 注入（引号闭合） =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: sql-union — SQL 注入（联合查询） =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: path-traversal — 路径穿越 =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: xss-script — 反射型 XSS =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: null-byte — 空字节截断 =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: huge-number — 长整型溢出 / 越界查询 =====
+14:38:21 | INFO  | 
+14:38:21 | INFO  | ===== 注入: emoji — 多字节字符编码异常 =====
+14:38:22 | INFO  | 
+14:38:22 | INFO  | ===== 注入: uuid-zero — 合法格式但无对应数据 =====
+14:38:22 | INFO  | 
+14:38:22 | INFO  | ===== 热搜词可搜索率 =====
+14:38:23 | INFO  | 热搜词命中率 60%，未命中: ['薯条', 'AABB']
+14:38:27 | INFO  | ================================================================
+14:38:27 | INFO  | 被测设备: AVD Lilishop_API30
+14:38:27 | INFO  | 包名/Activity: cn.lili.lilishop / io.dcloud.PandoraEntry
+14:38:27 | INFO  | Appium: http://127.0.0.1:4723   no_reset=True
+14:38:27 | INFO  | 接口(遗留): https://buyer-api.pickmall.cn/buyer
+14:38:27 | INFO  | 登录态: 未注入（鉴权域接口用例将 skip）
+14:38:27 | INFO  | ================================================================

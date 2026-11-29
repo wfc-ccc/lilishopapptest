@@ -1,0 +1,6 @@
+13:19:52 | INFO  | 点击 tab: 首页
+13:19:54 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:03 | INFO  | 点击 tab: 首页
+13:20:05 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
+13:20:05 | INFO  | 
+13:20:05 | INFO  | ===== 首页内容断言 =====

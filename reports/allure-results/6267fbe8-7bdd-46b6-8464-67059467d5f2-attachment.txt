@@ -1,0 +1,11 @@
+INFO     lilishop:base_page.py:243 back 退回 tabbar（第 1 次）
+INFO     lilishop:base_page.py:261 点击 tab: 首页
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/home/index[1]
+INFO     lilishop:logger.py:36 
+INFO     lilishop:logger.py:37 ===== 图形验证码检测 =====
+INFO     lilishop:base_page.py:261 点击 tab: 我的
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/user/my[4]
+INFO     lilishop:base_page.py:261 点击 tab: 我的
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/user/my[4]
+INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/user/my[4]
+INFO     lilishop:base_page.py:181 切到 WebView: pages/passport/login[13]
