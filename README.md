@@ -8,10 +8,10 @@
 |---|---|
 | 设备环境 | Android Studio AVD（API 30 / x86），APK 通过 `adb install` 部署，不使用真机 |
 | 技术栈 | Python 3.10、pytest、Appium-Python-Client 6.x、UiAutomator2、Allure |
-| 用例规模 | 108 条，其中 App UI 24 条、接口回归 84 条 |
+| 用例规模 | 130 条，其中 App UI 24 条、接口回归 106 条 |
 | UI 分层 | `smoke` / `regression` / `trade` 三级 marker |
-| 实测结果 | UI `-m smoke`：14 passed / 4 skipped / 0 failed（8m26s）；接口：79 passed / 4 skipped / 1 xfailed（40.6s） |
-| 缺陷产出 | P1 两条、P2 四条、观察项九条 |
+| 实测结果 | 接口：97 passed / 4 skipped / 5 xfailed（42.4s，0 failed）；UI `-m smoke`：14 passed / 4 skipped / 0 failed（8m26s，上一轮 AVD 实测，本次检测未复跑） |
+| 缺陷产出 | P1 四条、P2 六条、观察项十条 |
 
 UI 侧的 4 条 skip 由登录环节导致：短信登录点击「获取验证码」后触发滑动拼图人机校验，无法自动化通过。`LoginPage` 抛出自定义 `LoginError`，由 fixture 转为 `pytest.skip` 并注明原因，避免环境限制被误报为用例失败。
 
@@ -113,6 +113,8 @@ trade:
 ## 九、本地运行
 
 ```powershell
+# 0) 先装依赖：conftest.py 会 import BasePage → selenium，缺 selenium 时连 -m api 都收集不了
+python -m pip install -r requirements.txt
 # 1) Android Studio 创建 AVD：API 30 / x86 (Google APIs)，命名为 Lilishop_API30
 #    APK 仅含 arm64-v8a、armeabi-v7a、x86；纯 64 位 API33 镜像会报 INSTALL_FAILED_NO_MATCHING_ABIS
 # 2) 获取包名与启动 Activity
@@ -134,3 +136,41 @@ python -m pytest -m smoke --alluredir=reports/allure-results --html=reports/smok
 ```
 
 失败现场保存在 `screenshots/FAIL_*.png` 与 `logs/*_page.html`，后者包含 `contexts` 与 `titles` 快照，用于事后校准定位。
+
+## 十、补充用例（2026-12-02 检测）
+
+检测方式：先静态审计 12 个用例文件与四个域 Mixin 的对应关系，再用一次性探针脚本对演示环境做定向探测（排序 13 种写法、关键词 7 种形态、分类树全量遍历、SKU 混搭、图片直连），**确认真实行为之后才写断言**，避免「先写用例再猜期望」写出一批靠运气变绿的用例。
+
+### 10.1 新增覆盖（22 条，全部接口层）
+
+| 文件 | 条数 | 补的口子 |
+|---|---|---|
+| `testcases/test_api_protocol.py` | 6 | 此前没有任何 header 级断言：Content-Type、按字节 UTF-8 解码、错误体必须是 JSON、Cache-Control 与 nosniff、只读接口 405、未注册路径不泄漏、`timestamp` 与响应 `Date` 头的时钟一致性 |
+| `testcases/test_api_search_sort.py` | 9 | 排序参数（`search_goods` 支持 `sort` 却零用例）、关键词+分类交集、无效分类不得退化为全量、分类树层级连续性与叶子分类商品覆盖、关键词空格/通配符归一化 |
+| `testcases/test_api_integrity.py` | 7 | SKU 归属校验、详情价＝最低 SKU 价、在售商品库存、参数项完整性、缩略图与图集可用性、销量负数体检 |
+
+### 10.2 本次新发现的缺陷
+
+| 编号 | 级别 | 现象 | 固化用例 |
+|---|---|---|---|
+| BUG-007 | P1 | `sort` 参数不生效：13 种写法（`price asc` / `price_asc` / `price,asc` / `sortBy` / `sortField` / `orderBy` …）返回的价格序列与综合排序逐条相同，首条恒为 111.0，而库内明确存在 0.01 元商品 | `test_price_asc_orders_by_price`（xfail） |
+| BUG-008 | P2 | 关键词前后空格未 trim：`手机` 979 条 vs ` 手机 ` 27 条，`   ` 还能搜出 22 条含空格的商品 | `test_surrounding_spaces_are_trimmed`（xfail） |
+| BUG-009 | P2 | 关键词 `%` / `_` 未转义：两者都返回全量 24086 条，等同空关键词 | `test_wildcard_chars_do_not_match_everything`（xfail） |
+| BUG-010 | P1 | SKU 接口不校验 `goodsId` 与 `skuId` 的归属：A 的 goodsId 配 B 的 skuId 返回 200，并直接给出 B 的 SKU（价格与库存也属于 B） | `test_sku_must_belong_to_goods`（xfail） |
+| 观察项 | — | 未注册路径返回 403「未登录或token失效」而非 404：安全性可接受（不暴露路由表），但排障语义错误——路径打错会被 App 当成登录失效去引导重新登录 | `test_unknown_path_is_not_masked_as_business_result`（底线断言） |
+
+### 10.3 两条原用例的口径修正（不是产品回归）
+
+这两条在检测当日长期红灯，本质是断言把数据模型理解错了，留着会变成「每轮都红、每轮都被忽略」的假警报：
+
+1. `test_api_goods::test_search_detail_consistency` —— 搜索列表是 **SKU 维度**逐行返回（同一 `goodsId` 出现多行，`goodsName` 为「华为 1」「华为 2」），详情是 **SPU 维度**（「华为」），原断言要求两者相等必然失败。改为按 `skuId` 对齐名称与价格。
+2. `test_api_catalog::test_specs_carry_sku_and_stock` → `test_specs_cover_all_skus` —— `specs` 返回的是整个 SPU 的 SKU 矩阵（5 个 SKU 各带 `quantity` 与 `specValues`），不是「请求的那个 SKU 的规格」。改为断言 `specs` 集合 == 详情 `skuList` 集合、包含请求的 `skuId`、库存逐项一致。
+
+修正后接口回归：**97 passed / 4 skipped / 5 xfailed / 0 failed（42.4s）**。
+
+### 10.4 本次未覆盖（有意留白）
+
+- UI 层未新增用例：本机无 AVD、Appium 未启动，写出来也跑不了。把未验证的 UI 用例塞进回归集只会变成下一轮的红灯噪声，按「优惠券 → 地址管理 → 订单列表/取消 → 退换售后」的顺序补更划算。
+- 购物车/订单写操作仍依赖 `LILISHOP_TOKEN`，本次 4 条 skip；这批接口的幂等性与并发（同一 SKU 重复加购、数量并发修改）适合在拿到 token 后补。
+- 分页相关的 BUG-001（跨页重复）只是被 xfail 固化，仍未验证「加稳定排序键后是否真的修复」，属于需要后端配合的验证项。
+

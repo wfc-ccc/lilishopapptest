@@ -179,15 +179,35 @@ class TestSkuConsistency:
         assert int(data.get("quantity") or 0) == int(sku_detail.get("quantity") or 0), \
             f"库存分叉：详情 {sku_detail.get('quantity')} vs SKU 接口 {data.get('quantity')}"
 
-    def test_specs_carry_sku_and_stock(self, api, sample):
-        """P2：SKU 接口的 specs 必须指向该 skuId，且带非负库存（前端靠它置灰售罄规格）"""
+    def test_specs_cover_all_skus(self, api, sample):
+        """P2：SKU 接口的 specs 是「整个 SPU 的 SKU 矩阵」，不是单 SKU 的规格。
+
+        口径修正（2026-12-02 检测）：
+            原断言要求 specs 每一条的 skuId 都等于请求的 skuId，实测误报。
+            specs 实际返回该 goods 下全部 5 个 SKU（各带 quantity 与 specValues），
+            前端正是用它渲染「规格组合 → 是否售罄」的选择矩阵。
+            正确契约是：
+              ① specs 的 skuId 集合 == 详情 skuList 集合（规格矩阵不能漏 SKU）
+              ② 请求的 skuId 必须在其中（否则用户选中的规格在面板里不存在）
+              ③ 每个 spec.quantity 等于同 sku 在详情里的库存（分叉会让置灰判断出错）
+        """
         result = api.goods_sku(sample["goodsId"], sample["skuId"]).get("result") or {}
         specs = result.get("specs") or []
         assert specs, "SKU 接口缺少 specs，规格面板无法渲染"
+
+        ids = {str(s.get("skuId")) for s in specs}
+        assert sample["skuId"] in ids, f"请求的 sku 不在 specs 中: {ids}"
+
+        detail = api.goods_info(sample["goodsId"]).get("result") or {}
+        detail_skus = {str(s.get("id")): s for s in (detail.get("skuList") or [])}
+        assert ids == set(detail_skus), \
+            f"specs 与详情 skuList 不一致: specs={ids} 详情={set(detail_skus)}"
+
         for spec in specs:
-            assert str(spec.get("skuId")) == sample["skuId"], \
-                f"specs 指向了别的 skuId: {spec.get('skuId')}"
             assert int(spec.get("quantity") or 0) >= 0, f"库存为负: {spec.get('quantity')}"
+            sku = detail_skus[str(spec["skuId"])]
+            assert int(spec.get("quantity") or 0) == int(sku.get("quantity") or 0), \
+                f"库存分叉: spec {spec.get('quantity')} vs 详情 {sku.get('quantity')}"
 
 
 class TestHotWords:

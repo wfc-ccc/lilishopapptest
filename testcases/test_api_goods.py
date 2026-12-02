@@ -137,11 +137,25 @@ class TestGoodsDetail:
 class TestCrossInterface:
     @pytest.mark.p1
     def test_search_detail_consistency(self, api, sample):
-        """P1：跨接口一致性——搜索结果里的商品名/价格，进详情后不能变样"""
-        step("搜索 ↔ 详情 一致")
-        detail = api.goods_info(sample["goodsId"])["result"]
-        assert detail.get("goodsName") == sample["goodsName"], "同一商品在列表与详情中名称不一致"
+        """P1：跨接口一致性——列表与详情必须按 skuId 对齐，名称与价格不能变样。
 
-        # 价格允许促销价差异，但必须是合法数值
-        assert isinstance(float(detail.get("price")), float)
-        assert float(detail.get("price")) >= 0
+        口径修正（2026-12-02 检测）：
+            原断言写的是「列表 goodsName == 详情 goodsName」，实测会误报。
+            原因：搜索列表是 **SKU 维度**逐行返回的（同一 goodsId 出现多行，
+            goodsName 分别是「华为 1」「华为 2」），而详情返回的是 **SPU 维度**的
+            goodsName（「华为」）。两者本来就不该相等，正确的对齐键是 skuId。
+        """
+        step("搜索 ↔ 详情 一致（按 skuId 对齐）")
+        detail = api.goods_info(sample["goodsId"])["result"]
+        assert detail.get("goodsName"), "详情 SPU 名称为空"
+
+        skus = detail.get("skuList") or []
+        matched = next((s for s in skus if str(s.get("id")) == sample["skuId"]), None)
+        assert matched, f"列表 skuId={sample['skuId']} 不在详情的 skuList 中"
+
+        # 同一 SKU 的名称与价格必须一致（列表按 SKU 展示，详情规格面板也按 SKU 展示）
+        assert matched.get("goodsName") == sample["goodsName"], \
+            f"同一 SKU 名称分叉: 列表 {sample['goodsName']!r} vs 详情 {matched.get('goodsName')!r}"
+        assert abs(float(matched.get("price") or 0) - float(sample["price"])) < 1e-6, \
+            f"同一 SKU 价格分叉: 列表 {sample['price']} vs 详情 {matched.get('price')}"
+        assert float(detail.get("price") or 0) >= 0
