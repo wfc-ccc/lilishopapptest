@@ -1,4 +1,0 @@
-11:09:44 | INFO  | 点击 tab: 首页
-11:09:46 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
-11:09:46 | INFO  | 
-11:09:46 | INFO  | ===== 读取原生 tabbar =====

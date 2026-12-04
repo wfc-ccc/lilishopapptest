@@ -1,2 +1,0 @@
-INFO     lilishop:logger.py:36 
-INFO     lilishop:logger.py:37 ===== GET /goods/goods/sku/2125864897761988610/2125864897833291777 =====

@@ -15,7 +15,7 @@ from typing import Optional
 from selenium.common.exceptions import TimeoutException
 
 from pages.base_page import BasePage
-from pages.routes import PRODUCT
+from pages.routes import PRODUCT, SEARCH
 from pages.search_page import SearchPage
 from pages.tab_pages import CategoryPage
 from settings import Trade
@@ -35,20 +35,25 @@ class GoodsDetailPage(BasePage):
         return self
 
     def open_from_category(self, keyword: Optional[str] = None) -> "GoodsDetailPage":
-        """分类入口（默认）：分类页 → 第一个一级分类的商品列表 → 第一个商品。
+        """分类入口（默认）：左栏一级 → 右栏二级 → 结果页 → 第一个商品。
 
-        分类页点一级分类不会直接进详情，而是先到「该分类的商品列表」，
-        列表页的完整路由不确定，因此用「出现价格文本」作为列表就绪判据，
-        再点第一个价格卡片。
+        实测（2026-12-03）：点二级分类后跳的是**搜索结果页**（pages/navigation/search），
+        不是独立商品列表页；因此这里按结果页结构等价格卡片。
+
+        已知阻断 BUG-006：结果页只渲染排序栏、列表空白（搜索/分类两个入口都空），
+        所以本方法在当前版本会抛 TimeoutException——错误文案直接写明缺陷，
+        避免后来的人把它当成「选择器写错了」反复调定位。
         """
-        CategoryPage(self.driver).open().open_first_category()
-        # 定位说明：列表页路由未知，切到最新 pages/ 页面（这里允许非严格匹配，
-        # 因为「分类列表页」本身没有固定 title 可依赖；下一步用价格文本校验内容）
-        self.to_webview()
-        self.wait_goods_list()
+        cat = CategoryPage(self.driver).open()
+        cat.open_first_level(0)
+        leaf = cat.open_second_level()
+        log.info(f"二级分类「{leaf}」→ 结果页")
+        self.wait_webview(SEARCH)
         if not self.poll_bool(self.click_first_price_card, timeout=self.timeout, interval=1):
-            raise TimeoutException("分类商品列表没有可点击的商品卡片（列表可能未渲染）")
-        log.info("已点击分类列表首个商品")
+            raise TimeoutException(
+                "分类入口进入的结果页没有可点击的商品卡片（BUG-006：结果页只渲染排序栏，"
+                "接口同分类有数据）")
+        log.info("已点击分类结果页首个商品")
         self.wait_detail()
         return self
 

@@ -1,6 +1,0 @@
-11:11:49 | INFO  | 点击 tab: 首页
-11:11:51 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
-11:11:51 | INFO  | 
-11:11:51 | INFO  | ===== 切到我的 =====
-11:12:03 | INFO  | 点击 tab: 我的
-11:12:08 | INFO  | 切到 WebView: pages/tabbar/user/my[4]

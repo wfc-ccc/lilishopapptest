@@ -2,10 +2,16 @@
 #
 # 用法：
 #   .\run_tests.ps1                    # 默认跑 P0 冒烟（smoke）
-#   .\run_tests.ps1 -Scope api         # 只跑接口层（不需要设备，约 40s）
+#   .\run_tests.ps1 -Scope api         # 只跑接口层（testcases/api，不需要设备，约 40s）
+#   .\run_tests.ps1 -Scope ui          # 只跑 UI 层（testcases/ui，需要模拟器）
 #   .\run_tests.ps1 -Scope regression  # 回归（结算/下单等较慢用例）
 #   .\run_tests.ps1 -Scope ui -Allure  # 全部 UI 用例 + Allure 原始结果
 #   .\run_tests.ps1 -SkipDeviceSetup   # 设备与 Appium 已就绪，跳过准备步骤
+#
+# 为什么 api 用「目录」而不是 -m api：
+#   用例已按 testcases/ui 与 testcases/api 分目录存放，conftest 也随之拆分。
+#   -m api 仍会收集 ui 目录、从而 import selenium，机器上没装 Appium 就跑不起来；
+#   指定 testcases/api 则只加载接口层的 conftest，真正实现「无设备也能回归」。
 #
 # 设备准备逻辑不在这里手写 adb 命令，统一调用 driver_util.py：
 #   python driver_util.py ensure-device   # 在线则复用，否则拉起 AVD 并等 boot
@@ -68,8 +74,8 @@ $pytestArgs = @('-m', 'pytest', '-q', '--tb=short',
                 "--html=reports/$reportName", '--self-contained-html')
 
 switch ($Scope) {
-    'api'        { $pytestArgs += @('-m', 'api') }
-    'ui'         { $pytestArgs += @('-m', 'ui') }
+    'api'        { $pytestArgs += @('testcases/api') }
+    'ui'         { $pytestArgs += @('testcases/ui') }
     'smoke'      { $pytestArgs += @('-m', 'smoke') }
     'regression' { $pytestArgs += @('-m', 'regression') }
     'all'        { }

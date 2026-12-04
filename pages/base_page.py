@@ -427,6 +427,49 @@ class BasePage:
         except WebDriverException:
             return False
 
+    def js_texts(self, selector: str, limit: int = 50) -> List[str]:
+        """读取选择器命中的可见元素文本（结构优先，比整页文本拆分稳）。
+
+        为什么需要它：
+            分类页/搜索页里「同类元素」有固定 class（f-item / t-item / wes），
+            用整页 innerText 拆分会把页头标题、输入框 placeholder 混进来——
+            placeholder 与热搜词同名时，按文本点击会点到输入框，表现为「点了没反应」。
+        """
+        literal = json.dumps(selector, ensure_ascii=False)
+        script = """
+            var els = Array.from(document.querySelectorAll(%s))
+                .filter(function(e){ return e.offsetParent !== null; })
+                .slice(0, %d);
+            return els.map(function(e){ return (e.innerText || '').trim(); })
+                       .filter(function(t){ return t.length > 0; });
+        """ % (literal, limit)
+        try:
+            return self.driver.execute_script(script) or []
+        except WebDriverException:
+            return []
+
+    def js_click_css_text(self, selector: str, text: str) -> bool:
+        """在指定选择器的元素里按文本点击（先精确匹配，再包含匹配）。
+
+        与 js_click_text 的区别：后者全页扫描，容易被同名的 placeholder/标题抢走。
+        中文必须内联进脚本（arguments 传参会乱码，见 js_click_text 的说明）。
+        """
+        sel = json.dumps(selector, ensure_ascii=False)
+        target = json.dumps(text, ensure_ascii=False)
+        script = """
+            var els = Array.from(document.querySelectorAll(%s))
+                .filter(function(e){ return e.offsetParent !== null; });
+            var exact = els.filter(function(e){ return (e.innerText || '').trim() === %s; });
+            var fuzzy = els.filter(function(e){ return (e.innerText || '').indexOf(%s) >= 0; });
+            var el = exact[0] || fuzzy[0];
+            if (!el) return false;
+            el.click(); return true;
+        """ % (sel, target, target)
+        try:
+            return bool(self.driver.execute_script(script))
+        except WebDriverException:
+            return False
+
     def click_first_price_card(self) -> bool:
         """点当前 WebView 里第一个「带价格文本」的商品卡片（成功返回 True）。
 

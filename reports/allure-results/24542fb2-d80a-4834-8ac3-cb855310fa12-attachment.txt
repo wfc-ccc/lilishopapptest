@@ -1,7 +1,0 @@
-11:10:54 | INFO  | 点击 tab: 首页
-11:10:56 | INFO  | 切到 WebView: pages/tabbar/home/index[1]
-11:10:56 | INFO  | 
-11:10:56 | INFO  | ===== 切到分类 =====
-11:11:05 | INFO  | 点击 tab: 分类
-11:11:11 | INFO  | 切到 WebView: pages/tabbar/category/category[2]
-11:11:12 | INFO  | 切到 WebView: pages/tabbar/category/category[2]

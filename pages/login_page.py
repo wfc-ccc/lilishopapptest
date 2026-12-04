@@ -27,6 +27,15 @@ class LoginError(Exception):
     """登录流程失败（业务前置不满足，用例应直接 error 而不是 skip）"""
 
 
+# 人机校验的统一提示文案。两条抛错路径（一进登录页就被拦 / 点「获取验证码」后被拦）
+# 共用同一份说法，避免同一个环境问题在不同阶段给出不同措辞，用例与值班同学都要重新猜。
+CAPTCHA_HINT = (
+    "环境启用滑动拼图/图形验证码，短信登录无法自动化。处理方式："
+    "① 人工登录一次，配合 appium:no_reset=True 复用登录态；"
+    "② 或让测试环境对自动化账号关闭人机校验"
+)
+
+
 class LoginPage(BasePage):
     TITLE = LOGIN
 
@@ -69,7 +78,7 @@ class LoginPage(BasePage):
         def probe():
             page = self.page_text()
             if any(t in page for t in self.CAPTCHA_TEXTS):
-                raise LoginError("登录页要求图形验证码，自动化无法通过（需人工过码或接 OCR）")
+                raise LoginError("登录页要求图形验证码。" + CAPTCHA_HINT)
             return any(t in page for t in self.PAGE_TEXTS)
         return self.poll_bool(probe, timeout=timeout or self.element_timeout, interval=1)
 
@@ -98,10 +107,7 @@ class LoginPage(BasePage):
         def probe():
             page = self.page_text()
             if any(t in page for t in self.CAPTCHA_TEXTS):
-                raise LoginError(
-                    "环境启用滑动拼图/图形验证码，短信登录无法自动化。处理方式："
-                    "① 人工登录一次，配合 appium:no_reset=True 复用登录态；"
-                    "② 或让测试环境对自动化账号关闭人机校验")
+                raise LoginError(CAPTCHA_HINT)
             return len(self.visible_inputs()) >= 2 \
                 or any(t in page for t in self.SENT_TEXTS)
         return self.poll_bool(probe, timeout=timeout or self.element_timeout, interval=1)
@@ -109,9 +115,12 @@ class LoginPage(BasePage):
     # ------------------------------------------------------------------ 登录
     def login(self, mobile: str, sms_code: str, timeout: float = None) -> "LoginPage":
         """完整登录流程：填手机号 → 勾协议 → 获取验证码 → 填验证码 → 提交 → 校验登录态"""
-        self.open_from_mine()
+        # 顺序很关键：先判断登录态，再打开登录页。
+        # 反过来（先 open_from_mine 再 is_logged_in）会在判断时把「我的」页拉回前台，
+        # 登录页窗口被挤掉，紧接着的 wait_login_page 就会等一个已经不存在的页面。
         if self.is_logged_in():
             return self
+        self.open_from_mine()
 
         self.wait_login_page()
 

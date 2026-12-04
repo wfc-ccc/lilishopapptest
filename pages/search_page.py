@@ -23,6 +23,10 @@ class SearchPage(BasePage):
     TITLE = SEARCH
     RESULT_BAR = "综合排序"
 
+    # 热搜词的固定结构：keywordBox > wes（点错会点到 input 的 placeholder，
+    # 因为 placeholder 文案与第一个热搜词完全相同，表现为「点了没反应」）
+    HOT_WORD_SELECTOR = "[class*='keywordBox'] [class*='wes']"
+
     # ------------------------------------------------------------------ 入口
     def open_from_home(self) -> "SearchPage":
         """首页搜索框 → 搜索页"""
@@ -50,7 +54,10 @@ class SearchPage(BasePage):
 
     # ------------------------------------------------------------------ 搜索动作
     def hot_words(self) -> list:
-        """热搜词：去掉固定文案后剩下的行就是词"""
+        """热搜词：优先按 keywordBox 结构读，读不到再退化为整页文本拆分"""
+        words = self.js_texts(self.HOT_WORD_SELECTOR)
+        if words:
+            return [w.strip() for w in words if w.strip()]
         text = self.page_text()
         noise = {"取消", "热门搜索", "清空搜索历史", "搜索", ""}
         return [line.strip() for line in text.splitlines() if line.strip() not in noise]
@@ -65,9 +72,15 @@ class SearchPage(BasePage):
         return self
 
     def search_hot_word(self, word: str) -> "SearchPage":
-        """直接点热搜词（输入事件的另一条路径，用于验证「点词」也能进结果页）"""
+        """点热搜词（输入事件的另一条路径，用于验证「点词」也能进结果页）
+
+        定位说明：必须限定在 keywordBox 内点。全页按文本点会命中输入框的同名
+        placeholder（页面首个热搜词就显示在 placeholder 里），点了没有提交动作。
+        """
         self.to_webview(self.TITLE)
-        self.tap_text(word)
+        if not self.js_click_css_text(self.HOT_WORD_SELECTOR, word):
+            raise TimeoutException(f"热搜词「{word}」点不到，当前列表: {self.hot_words()}")
+        log.info(f"点击热搜词: {word}")
         return self
 
     # ------------------------------------------------------------------ 结果判据

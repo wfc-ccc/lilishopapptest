@@ -1,8 +1,0 @@
-INFO     lilishop:conftest.py:60 Appium 会话已创建: 37e21d90-b841-455d-8dc5-b7804ee21cf0
-INFO     lilishop:conftest.py:61 设备模式: UDID 直连 (Lilishop_API30)
-INFO     lilishop:base_page.py:261 点击 tab: 首页
-INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/home/index[1]
-INFO     lilishop:logger.py:36 
-INFO     lilishop:logger.py:37 ===== 我的页登录态结构 =====
-INFO     lilishop:base_page.py:261 点击 tab: 我的
-INFO     lilishop:base_page.py:181 切到 WebView: pages/tabbar/user/my[4]

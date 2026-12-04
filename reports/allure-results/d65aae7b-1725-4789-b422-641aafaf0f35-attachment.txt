@@ -1,3 +1,0 @@
-13:14:22 | INFO  | 匿名客户端就绪，uuid=2ebe0e74-4cb7-4021-9799-f27ea2dc98ff
-13:14:22 | INFO  | 
-13:14:22 | INFO  | ===== GET /goods/goods/search 默认分页 =====

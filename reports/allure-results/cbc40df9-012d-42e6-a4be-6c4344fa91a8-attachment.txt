@@ -1,3 +1,0 @@
-INFO     lilishop:conftest.py:41 匿名客户端就绪，uuid=ad7619de-a572-4b5b-9c2d-d81ee4bce0cc
-INFO     lilishop:logger.py:36 
-INFO     lilishop:logger.py:37 ===== GET /goods/goods/search 默认分页 =====
